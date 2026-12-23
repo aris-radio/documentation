@@ -47,7 +47,7 @@ CRC is CRC-16-CCITT, polynomial `0x1021`, initial value `0xFFFF`, neither reflec
 |---|---|---|
 | 31–28 | VER | 3 |
 | 27–20 | DEST | Number of **additional** destinations: 0 for a single one |
-| 19–17 | OPT | 0 data, 1 acknowledgement, 2 hello, 3 courier, 4 freshness (section 4.1) |
+| 19–17 | OPT | 0 data, 1 acknowledgement, 2 hello, 3 courier, 4 freshness (section 4.1), 5 administration (section 4.2) |
 | 16 | FROM | R is present |
 | 15–10 | SEQ | Fragment number, 0 to 63 |
 | 9 | RET | The origin repeats until it is acknowledged |
@@ -120,7 +120,7 @@ the window. A counter already received is not delivered again, but is acknowledg
 ### 4.1 Freshness
 
 The windows are in RAM. A node that restarts, or that has to forget another one for lack of memory, could take a recorded chunk for a new one.
-This applies to messages: OPT 0 and 3.
+This applies to messages: OPT 0, 3 and 5.
 
 * **Counters advance together.** A node starts each message and each HELLO with a counter above the highest one that it has heard in any
   authentic chunk, unless a message of its own is waiting for its acknowledgement. It must ignore counters from `0xF0000000` on.
@@ -141,6 +141,21 @@ Below the floor it may be a message from a node that lags behind, so its origin 
    of the answer, with everything before it closed except the counters listed, and processes the chunk that it kept.
 
 For hop by hop repetition, the question confirms the reception of the message, and the answer, that of the question.
+
+### 4.2 Change of key
+
+Each module may have an *administration key* that only its owner knows. With it, the key of the network is changed without visiting the modules, and one
+that was stolen is left out because it never gets the next key.
+
+* A chunk OPT 5 carries an order or its answer, as an acknowledged message of one chunk. Relays also accept those addressed to them; repeaters do not.
+* Payload: SERIAL (6), body, tag (8). The body is encrypted with AES-128-GCM and a key derived from the administration key as in section 4, with the
+  label `ARISR3-ADM` and context 0. Nonce: 0 in an order or 1 in an answer, five zeros, SERIAL. Additional data: MAC of the module that receives the order.
+* Order: 1, network ID (4), next key (16). Answer, with the same SERIAL: `0x81`, result (1), 0 if the key has been stored.
+* A module must ignore an order whose SERIAL is not greater than that of the last one obeyed, which it keeps in permanent memory.
+
+A module that has stored the next key goes on transmitting with the current one and accepts both. The change starts at one node, which
+begins to use the next key and sends a HELLO. The others change when they receive the first authentic chunk with it, and send theirs, so
+that the change spreads over the network. During one hour they still accept the previous key, and then forget it.
 
 A network without key is *public*: SEC = 0, signature byte 0, no tag. It gives no protection at all.
 

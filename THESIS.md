@@ -20,16 +20,21 @@ ARISR was born as the degree thesis of Zheng Lin Lei (2026). This page says what
 * Routing over several hops with repair, repetition at each hop
 * Courier with custody of the messages
 * Regions outside Europe and duty cycle
+* Change of the network key by radio, leaving out a stolen module
 * Simulator, emulation of the firmware, fuzzing, continuous integration
 * Driver for computers and web page
 
 ## Still open
 
 * Build the board, tune its radio, measure range and consumption, certification
-* Change of key over the air, a key for each pair of nodes
-* Frequency negotiation (bits NEG and FREQ), more than one channel
-* Update of the firmware by radio
-* Low power operation: today the receiver is always on
+* A key for each pair of nodes
+* Frequency negotiation (bits NEG and FREQ), more than one channel. A module has one receiver: on another channel it stops hearing its
+  neighbours, and routes depend on hearing them. Until there are measurements, split a crowded area in two networks with their own
+  frequency and a courier with two radios
+* Update of the firmware by radio. The image has 34 KB: about 200 chunks, 2.6 hours for each hop with SF7 and 1 % of duty cycle, 15 hours with
+  SF9. The STM32F103 has no room for two images, so a failure would leave it dead; the STM32F411 has. It needs a boot loader tested on a real board
+* Low power operation: the receiver is always on. A node that sleeps has to agree with a neighbour when to listen, and the
+  gain can only be measured on a real board
 
 ## Contradictions resolved
 

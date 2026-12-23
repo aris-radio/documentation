@@ -3,8 +3,7 @@
 An Arduino or an ESP32 may talk to a module over SPI. It leaves the serial port free, and it is faster than 115200 baud.
 
 > [!WARNING]
-> The SPI port is the least tested part of the project. The emulator has no SPI in slave mode, so this has been checked by unit tests of the framing and by reading
-> the code, **never running**. If you try it, tell us how it went. If you need something certain, use the serial port.
+> The serial port is the easiest way to begin. Go to SPI when the rest already works, and tell us how it went: [state of each part](../status.md).
 
 ## Wiring
 

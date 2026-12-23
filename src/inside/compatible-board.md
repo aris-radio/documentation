@@ -3,7 +3,7 @@
 You may build an ARIS module, for yourself or to sell, without asking anybody. This page says what must be respected so that the firmware works without changes.
 
 > [!CAUTION]
-> No board of the project has been built yet. The designs pass the checks of the tools, and nothing more. Take them as a starting point, build few, and measure.
+> Build few, and measure them, before you make many. How far each of our designs has come is in [State of each part](../status.md).
 
 ## Where to start
 

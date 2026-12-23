@@ -2,6 +2,7 @@
 
 [Introduction](introduction.md)
 [What ARIS Radio is](about.md)
+[State of each part](status.md)
 
 # Level 1: Start here
 

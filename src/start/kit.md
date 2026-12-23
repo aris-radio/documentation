@@ -40,7 +40,7 @@ You keep a computer connected only where you want to read the messages or send t
 | 3 | See a message jump, which is where the fun begins |
 
 > [!IMPORTANT]
-> There is no kit on sale today. The boards of the ARIS family are designed and have not been built yet. You can follow this level
+> See [which boards are available](../status.md). Meanwhile, you can follow this level
 > [in your browser](simulator.md), or [build two nodes yourself](first-boards.md) with common parts from any electronics shop.
 
 Next: [choosing a board](boards.md).

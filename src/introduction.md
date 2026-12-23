@@ -30,17 +30,7 @@ crossing several nodes takes from half a second to several seconds.
 
 ## How far along the project is
 
-You should know this before spending time or money.
-
-| Part | State |
-|---|---|
-| Protocol and network | Work in unit tests and in simulated networks of up to 100 nodes |
-| Firmware | Published as a pre-release. The real program runs in an emulator, two boards at a time |
-| Boards | Designed and checked by software. **None has ever been built**, and none is on sale |
-| Real radio | **Nobody has measured a real link yet**. You could be the first |
-| Certification | None (CE, FCC or any other) |
-
-So this book never promises a distance or a battery life. Where a number comes from a calculation or a simulation, it says so.
+Everything has its place on one page: [State of each part](status.md). Look at it before you spend money. The rest of the book describes ARIS as a whole.
 
 ## Which path to take
 

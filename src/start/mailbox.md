@@ -22,8 +22,8 @@ Open door: the magnet moves away, and the contact opens. Closed door: the contac
 * A plastic box, and power for the mailbox node: a USB charger, or a power bank.
 
 > [!NOTE]
-> The radio of the node listens all the time, also when nothing happens, and there is no way to put it to sleep yet. With a power bank, expect to
-> recharge it often. Nobody has measured how often. Some power banks also switch themselves off when little is drawn from them.
+> The radio of the node listens all the time, also when nothing happens. With a power bank, expect to
+> recharge it often. Some power banks also switch themselves off when little is drawn from them.
 
 ## 1. Try it on the table
 

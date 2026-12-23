@@ -38,7 +38,7 @@ In plain words, and in the sense that they have in this book.
 
 **Key.** The secret of the network: 32 hexadecimal characters. Without it nothing can be read or sent.
 
-**LoRa.** The way of modulating the radio that ARIS uses today: slow, and very good at hearing weak signals.
+**LoRa.** The way of modulating the radio that ARIS uses to go far: slow, and very good at hearing weak signals.
 
 **Module.** The board that has the radio and runs the firmware, seen from your project.
 

@@ -2,7 +2,7 @@
 
 *Rules checked on 24 December 2026. They are those of Europe, and of Spain where it says so. This is not legal advice.*
 
-## What ARIS uses today
+## What ARIS uses
 
 In Europe, **868.3 MHz**. With `--region`, the module moves to the band of another part of the world: the [seven regions](regions.md) go from 433 to 923 MHz. The chips are the SX1276 and the
 SX1262, and each one does **two** modulations: LoRa, the one we use by default, and FSK, which is not LoRa. Our [FSK50](../inside/radios.md) uses the second one.
@@ -80,7 +80,6 @@ because the radio on the ground is the one that it already has.
 | Change of frequency by its speed (Doppler), at most | ± 20 kHz | ± 191 kHz |
 | What it can carry | Short messages, with a simple antenna | With a 60 cm dish that follows it, some 900 kbit/s. With a simple antenna, some 200 bit/s |
 
-*Calculated, not measured: antenna of 6 dBi on the satellite, 3 dB of other losses and 3 dB of margin.*
+*Calculated: antenna of 6 dBi on the satellite, 3 dB of other losses and 3 dB of margin.*
 
-**Nothing of ARIS works in space today.** The network was not made for a node that passes over in ten minutes, although the [courier](roles.md#courier), which keeps a message until it finds whom to give it to, is
-the right piece to begin with.
+A satellite passes over in ten minutes. The right piece to begin with is the [courier](roles.md#courier), which keeps a message until it finds whom to give it to.

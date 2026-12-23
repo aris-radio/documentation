@@ -28,11 +28,10 @@ free, and it says nothing about the quality of your product. Until then use `0xF
 
 ## ARIS Alliance Certified Manufacturer
 
-> **Proposal.** The programme is not open: the ARIS Alliance is not a legal entity yet, and nobody can certify a product today. We publish it so that
-> manufacturers can say what they think in [Discussions or issues](https://github.com/aris-radio/documentation/issues).
+> The programme is being written in the open. Say what you think in [Discussions or issues](https://github.com/aris-radio/documentation/issues), and see in [State of each part](../status.md) when it takes products.
 
 A person who buys two devices with the mark **ARIS Certified** should be able to trust that they understand each other. For that, a product
-would have to pass this before it is sold with the mark:
+passes this before it is sold with the mark:
 
 1. **Protocol.** A public set of tests against a reference node.
 2. **Data.** The common quantities mean what the table says.
@@ -40,7 +39,7 @@ would have to pass this before it is sold with the mark:
 4. **Security.** A way to receive reports of vulnerabilities, and a commitment to correct them.
 5. **Law.** Your own declarations (CE, FCC…). ARIS Certified does **not** replace them.
 
-What we want it to be: cheap for the small, free for schools and for the tests you run yourself, and with every rule in public.
+It is meant to be cheap for the small, free for schools and for the tests you run yourself, and with every rule in public.
 
 ## Test yours now
 

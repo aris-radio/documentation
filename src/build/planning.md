@@ -4,8 +4,8 @@ A network is planned on a map, with a pencil, before buying the last node. This 
 
 ## 1. How far does one jump reach?
 
-Nobody can tell you from a table. It depends on the height of the antennas, on what is in between and on the noise of the place. And for ARIS nobody has measured it yet: the "range" of the
-live page comes from a formula.
+Nobody can tell you from a table. It depends on the height of the antennas, on what is in between and on the noise of the place. The "range" of the live page
+comes from a formula.
 
 What is known, and always true:
 

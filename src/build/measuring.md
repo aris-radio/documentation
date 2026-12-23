@@ -59,7 +59,7 @@ For a short burst of twenty at SF7 you may go faster: the first 3.6 seconds of t
 
 The CSV has one line for each message: `n,time,ok,seconds,transmissions,rssi,snr,relayed`. If you use the same file twice, it adds to the end.
 
-If you publish it, it will be the first measurement of ARIS on real radio. [How to tell us](../start/first-boards.md#what-to-write-down).
+Publish it: it helps everybody to plan. [How to tell us](../start/first-boards.md#what-to-write-down).
 
 ## From Python
 

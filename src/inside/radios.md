@@ -9,13 +9,13 @@ network, the security and the messages of ARIS do not depend on it.
 
 | Step | State |
 |---|---|
-| Protocol that does not depend on the radio | Done, tested in simulation |
-| Open modulation (FSK) on the same chip, without LoRa | Done, tested with the real firmware in an emulator. Not measured on the air |
-| The same two profiles on a second chip, the SX1262 | Done from version 2.3, tested with the real firmware in an emulator, talking to an SX1276. Not measured on the air |
+| Protocol that does not depend on the radio | Done |
+| Open modulation (FSK) on the same chip, without LoRa | Done |
+| The same two profiles on a second chip, the SX1262 | Done, from version 2.3 |
 | The same FSK on chips of other makers | Next. The [radio slot](compatible-board.md#the-radio-slot) of the Classic and Edu boards is for this |
 | Waveform of our own, with error correction | Research. Help wanted |
 
-There is no ARIS radio chip, and we will say so until there is one.
+An ARIS radio chip is where this road leads. What has been checked in each step is in [State of each part](../status.md).
 
 ## Profiles
 

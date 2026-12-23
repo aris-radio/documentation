@@ -19,8 +19,8 @@ The rest of this page says what became of each part of the thesis.
 | Stop and wait, RTT for each address | Implemented. The fixed wait of 30 ms was shorter than one LoRa transmission, so it is computed from time on air |
 | Several destinations, urgent and not urgent | Implemented |
 | Discovery, routes, relays, repeaters, couriers, ghosts | Implemented and simulated |
-| STM32F1 prototype, STM32F4 module | Firmware for both, tested in an emulator |
-| Board with SX1276, USB serial, SPI host, protections | Designed in KiCad, revision A, not built |
+| STM32F1 prototype, STM32F4 module | Firmware for both |
+| Board with SX1276, USB serial, SPI host, protections | Designed in KiCad, revision A |
 
 ## Left as future work in the thesis, done here
 

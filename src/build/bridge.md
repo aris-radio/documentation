@@ -77,5 +77,4 @@ Write `ARIS_MQTT_PASSWORD=…` in `/etc/aris-bridge.env`, readable only by root,
 
 ## State
 
-Tested against a real broker with a simulated module, and the module's side in an emulator. Nobody has tried it yet with real radio and a real
-Home Assistant: [tell us](https://github.com/aris-radio/lib-arisr-c/issues) if you do.
+It is in [State of each part](../status.md). If you use it at home, [tell us](https://github.com/aris-radio/lib-arisr-c/issues) how it goes.

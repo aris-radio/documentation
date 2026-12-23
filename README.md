@@ -22,8 +22,8 @@ depend on it: sensors in the field, gates and pumps, alarms, orders to a group o
 |---|---|
 | **Who can use it** | Anybody, also to earn money. Nothing to sign and nothing to pay |
 | **Who can manufacture** | Anybody, from the specification or from our boards, respecting [their licences](https://aris-radio.github.io/documentation/inside/manufacturers.html). The legal declarations of the product are the maker's |
-| **What is sold** | Today, nothing. Finished boards, when they have been built and measured. Never the protocol, a subscription or your data |
-| **Who looks after it** | This project. The *ARIS Alliance* that would do it is not a legal entity yet |
+| **What is sold** | Finished boards of the family, Nano, Mini, Classic and Edu, once built and measured: [what is available now](https://aris-radio.github.io/documentation/status.html). Never the protocol, a subscription or your data |
+| **Who looks after it** | The ARIS Alliance, with a mark for the products of other makers that pass its tests |
 
 [The long answer](https://aris-radio.github.io/documentation/about.html)
 
@@ -37,12 +37,7 @@ depend on it: sensors in the field, gates and pumps, alarms, orders to a group o
 
 ## State of the project
 
-| Part | Checked | Not checked |
-|---|---|---|
-| Protocol and network | Unit tests, random input, simulated networks of up to 100 nodes | Real radio links |
-| Firmware F103 and F411 (2.3.0, pre-release) | The real binaries, two boards at a time, in an emulator | Physical boards, SPI host port, power consumption |
-| Boards | Electrical and design rules, by the tools | Never built, not on sale, no certification |
-| Host drivers | Against the emulated firmware, unit tests | Windows with the C driver, Arduino example |
+What has been checked in each part, and what comes next, is on [one page of the book](https://aris-radio.github.io/documentation/status.html).
 
 Have you tried it on real boards? [Tell us](https://github.com/aris-radio/documentation/issues), also if it went wrong. It is what the project needs most.
 

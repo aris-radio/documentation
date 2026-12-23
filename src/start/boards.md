@@ -16,15 +16,14 @@ size and in what they have around the radio.
 | **Nano** | You design your own product | As small as reasonable. It is soldered onto another board |
 
 > [!IMPORTANT]
-> The four are **designed, not built, and not on sale**. The pictures are drawn by the computer. This table helps you to choose when they exist. If you want something in
-> your hands today, go to [Building your first two nodes](first-boards.md).
+> The pictures are drawn by the computer. See [which ones are available](../status.md). To begin with common parts from any shop, go to [Building your first two nodes](first-boards.md).
 
 ## Three questions that decide
 
 **Is it your first time?** Edu. You can see it work without connecting anything else.
 
-**Will it live outside?** Mini, inside a box that keeps the rain out. Be aware that today the radio listens all the time, so it
-uses power all the time. There is no sleep mode yet, and nobody has measured how long a battery lasts.
+**Will it live outside?** Mini, inside a box that keeps the rain out. The radio listens all the time, so it
+uses power all the time: think of a charger or a solar panel.
 
 **Is it going to stay next to a computer?** Classic.
 

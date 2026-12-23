@@ -4,7 +4,7 @@ ARIS is an open standard that lets small devices talk to each other by radio. No
 central box: each device speaks directly to the others, and when two of them are too far apart, one in the middle passes the
 message on.
 
-It is free to use and free to implement. The specification, the firmware, the boards and this book are public.
+It is free to use and free to implement. The specification, the firmware, the boards and this book are public. Who is behind it, who can use it or manufacture, and what will be sold: [What ARIS Radio is](about.md).
 
 ## The problem
 

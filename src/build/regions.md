@@ -70,6 +70,8 @@ You want to read 20 sensors in EU868 at SF9, all through the same relay, 16 byte
 
 ## Another frequency
 
+*Which bands there are, whether one can be yours, and what about space: [Frequencies](frequencies.md).*
+
 `--freq-a` and `--freq-b` accept anything that the chip can do, from 137 to 1020 MHz. The firmware **does not check** whether it is allowed, and it goes on applying the power and the duty cycle of the region. Two uses that make sense:
 
 * Two networks in the same place, each on its own frequency, so as not to disturb each other.

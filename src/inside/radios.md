@@ -2,7 +2,7 @@
 
 *Since version 2.2.*
 
-ARIS is not LoRa. LoRa is one way of moving its chunks through the air, a very good one for distance, but it belongs to one company. The
+ARIS is not LoRa. The SX1276 and the SX1262 are sold as "LoRa chips", but they also do FSK, which is open and which chips of many makers do. LoRa is one way of moving its chunks through the air, a very good one for distance, but it belongs to one company. The
 network, the security and the messages of ARIS do not depend on it.
 
 ## Where we are

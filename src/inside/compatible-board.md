@@ -21,8 +21,9 @@ Do not change it, and you will use the published binaries, with their updates.
 
 | Function | Pin | Function | Pin |
 |---|---|---|---|
-| Radio 1: NSS, RESET, DIO0 | PA4, PA3, PB0 | Host over SPI: NSS, SCK, MISO, MOSI | PB12, PB13, PB14, PB15 |
-| Radio 2: NSS, RESET, DIO0 | PA2, PA1, PB1 | HOST_IRQ | PB10 |
+| Radio 1: NSS, RESET, DIO0 (SX1276) or DIO1 (SX1262) | PA4, PA3, PB0 | Host over SPI: NSS, SCK, MISO, MOSI | PB12, PB13, PB14, PB15 |
+| Radio 1: BUSY, only with an SX1262 | PB5 | HOST_IRQ | PB10 |
+| Radio 2, an SX1276: NSS, RESET, DIO0 | PA2, PA1, PB1 | | |
 | SCK, MISO, MOSI of both radios | PA5, PA6, PA7 | Serial TX, RX | PA9, PA10 |
 | Status light, active low | PC13 | TX, RX lights, active high | PB8, PB9 |
 | Button to GND | PA0 | SWDIO, SWCLK | PA13, PA14 |

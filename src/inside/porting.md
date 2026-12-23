@@ -12,7 +12,7 @@ If you only want to **use** a module from another chip, you do not need this: th
 | Flash | 64 KB | 33 KB of program, two pages for the configuration, and room |
 | SPI | One, master, mode 0 | The radio, up to 10 MHz |
 | Serial port, or SPI slave | One | The host |
-| Pins | NSS, RESET and DIO0 for each radio | |
+| Pins | NSS, RESET and DIO0 for each radio. With an SX1262, DIO1 instead of DIO0, and BUSY | |
 | Flash that the program can erase | Two pages that nothing else uses | Configuration and counters |
 | Clock | Milliseconds, with an error under 1 % | Waiting times and duty cycle |
 
@@ -36,6 +36,7 @@ cc -std=c11 -Wall -Wextra -c -I../firmware-core/include -I../lib-protoarisr-c/in
 |---|---|
 | `select`, `xfer` | NSS stays low during a whole operation of several bytes |
 | `reset` | Released means **floating or high**. The SX1276 has its own pull-up |
+| `busy` | Level of BUSY of an SX1262. Without a wire it must read *true*: use a pull-up. `NULL` if the board has none |
 | `dio0` | The level of the pin, not an edge |
 | Flash `read`, `erase`, `write` | An erased page must read `0xFF`. `write` receives offsets and lengths in multiples of 4 bytes: if your flash writes bigger units, adapt it there. Return `false` if it fails: the firmware then refuses to transmit rather than repeat a counter |
 | `millis` | 32 bits, and it goes on after overflowing |
@@ -47,7 +48,7 @@ cc -std=c11 -Wall -Wextra -c -I../firmware-core/include -I../lib-protoarisr-c/in
 
 1. **Clock and serial port.** Pass each received byte to `app_host_byte` **from the main loop**, never from the interrupt. `arisr info` answers now.
 2. **Flash.** Configure a network, cut the power and look at whether `arisr info` still has it.
-3. **Radio.** With a network configured, `arisr info` must say `radios 1`. If it says `no radio`, read register `0x42` of the SX1276 by hand: it must return `0x12`.
+3. **Radio.** With a network configured, `arisr info` must say `radios 1`. If it says `no radio`, read register `0x42` of the SX1276 by hand: it must return `0x12`. With an SX1262, look at BUSY: it goes down some milliseconds after a reset.
 4. **DIO0**, and with it the first message. Antenna on.
 5. **Watchdog.** Let it allow for the longest erase of your flash.
 6. **Sleep** when `app_poll` returns `true`, until the next interrupt or millisecond.

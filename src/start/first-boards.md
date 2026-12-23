@@ -12,7 +12,7 @@ You need to solder, or to have a friend who does.
 | Quantity | Part | Notes |
 |---|---|---|
 | 2 | "Blue Pill" board, with the chip STM32F103C8 | The one with a crystal marked 8.000 |
-| 2 | Radio module with an **SX1276**, for your band, such as RFM95W-868S2 | An SX1262 or an LLCC68 does **not** work: other chip, other driver |
+| 2 | Radio module with an **SX1276**, for your band, such as RFM95W-868S2 | The easiest to wire. For an SX1262 see [below](#with-an-sx1262). An LLCC68 has not been tried |
 | 2 | Antenna for that band | A 433 MHz antenna is not good for 868 MHz |
 | 2 | USB to serial adapter **at 3.3 V** | It is how the computer talks. The USB connector of the board only gives power |
 | 1 | ST-Link V2 | Loads the firmware. One is enough for all |
@@ -46,6 +46,23 @@ Check each line twice, with this list:
 - [ ] The wires of the radio are shorter than 10 cm.
 - [ ] Each board gets power from one source only: its USB **or** the adapter, not both.
 - [ ] **The antenna is on.**
+
+### With an SX1262
+
+It works from version 2.3 of the firmware, **tested in an emulator only**. Until 2.3 is among the releases, you have to build it yourself. The firmware finds out which chip
+there is: you configure nothing. The wires are the same, except these two:
+
+| Radio | Board |
+|---|---|
+| DIO1, instead of DIO0 | PB0 |
+| **BUSY** | PB5 |
+
+A node with an SX1262 and another with an SX1276 can talk to each other.
+
+Read the page of the module before you buy it:
+
+* It must move its antenna switch by itself, from DIO2. If it has pins called RXEN and TXEN, it needs a signal that the firmware does not give yet.
+* If it has a TCXO, it must work at 1.8 V and take its supply from DIO3.
 
 Two optional extras: an LED with its resistor from PB8 to GND lights when the node transmits, and one from PB9 to GND when it receives. A push button between PA0 and
 GND sends a test message. It will be useful in [the mailbox](mailbox.md).

@@ -7,7 +7,7 @@
 | Repository | What it holds | Depends on |
 |---|---|---|
 | [lib-protoarisr-c](https://github.com/aris-radio/lib-protoarisr-c) | The protocol: chunks, cryptography, network, regions, simulator | Nothing. No dynamic memory in version 3, no operating system |
-| [firmware-core](https://github.com/aris-radio/firmware-core) | What every module shares: host interface, storage, SX1276 driver, supervision, STM32 port, emulation | lib-protoarisr-c |
+| [firmware-core](https://github.com/aris-radio/firmware-core) | What every module shares: host interface, storage, drivers of the SX1276 and SX1262, supervision, STM32 port, emulation | lib-protoarisr-c |
 | [firmware-stm32f1xx](https://github.com/aris-radio/firmware-stm32f1xx), [firmware-stm32f4xx](https://github.com/aris-radio/firmware-stm32f4xx) | Files of the chip maker, memory layout, limits | firmware-core |
 | [lib-arisr-c](https://github.com/aris-radio/lib-arisr-c) | The side of the host, in C and Python, and the `arisr` command | Nothing (Python: pyserial) |
 | [hardware-stm32f4xx](https://github.com/aris-radio/hardware-stm32f4xx) | Reference board with the radio built from discrete parts | KiCad 8 |

@@ -62,6 +62,6 @@ In plain words, and in the sense that they have in this book.
 
 **SNR.** How far the signal is over the noise, in decibels. LoRa works even when it is negative.
 
-**SX1276.** The radio chip that ARIS supports today.
+**SX1276, SX1262.** The radio chips that ARIS supports. The second is newer. They understand each other.
 
 **Terminal.** The window where you write orders to the computer.

@@ -10,7 +10,7 @@ A board carries two important chips.
 
 * The **microcontroller** is a very small computer. It runs one program, the ARIS **firmware**, from the moment it gets power. It has no
   screen and no keyboard.
-* The **radio** turns numbers into waves and waves into numbers. ARIS uses one called **SX1276**.
+* The **radio** turns numbers into waves and waves into numbers. ARIS works with two: **SX1276** and, from version 2.3, **SX1262**.
 
 It also has a few lights, called LEDs, which tell you [how it is](lights.md).
 

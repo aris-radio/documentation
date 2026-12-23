@@ -11,6 +11,7 @@ network, the security and the messages of ARIS do not depend on it.
 |---|---|
 | Protocol that does not depend on the radio | Done, tested in simulation |
 | Open modulation (FSK) on the same chip, without LoRa | Done, tested with the real firmware in an emulator. Not measured on the air |
+| The same two profiles on a second chip, the SX1262 | Done from version 2.3, tested with the real firmware in an emulator, talking to an SX1276. Not measured on the air |
 | The same FSK on chips of other makers | Next. The [radio slot](compatible-board.md#the-radio-slot) of the Classic and Edu boards is for this |
 | Waveform of our own, with error correction | Research. Help wanted |
 
@@ -22,7 +23,7 @@ A network uses one profile: a node with LoRa and another with FSK do not hear ea
 
 | | LoRa SF7, 125 kHz | FSK50 |
 |---|---|---|
-| Time on air of 60 bytes | 108 ms | 11.5 ms |
+| Time on air of 60 bytes | 113 ms | 11.5 ms |
 | Messages in a band with 1 % duty cycle | × 1 | × 9 |
 | Signal needed | 7.5 dB *below* the noise | 8 dB *above* the noise |
 | Range in the model of our simulator | × 1 | between 1/2 and 1/6 |
@@ -47,8 +48,8 @@ FSK50 is refused in US915 and AU915: their rules ask for 500 kHz of bandwidth or
 | Preamble | 5 bytes `0xAA` |
 | Sync word | `A5 2D D4 C3` |
 | Length | 1 byte: bytes of the chunk |
-| Content | The ARIS chunk, whitened (PN9 of the SX1276, `DcFree` = 10) |
-| CRC | 2 bytes, CCITT, as the SX1276 with `CrcOn` = 1 and `CrcWhiteningType` = 0 |
+| Content | The ARIS chunk, whitened (PN9 of the SX1276, `DcFree` = 10; on an SX1262, seed `0x1FF`) |
+| CRC | 2 bytes, CCITT, as the SX1276 with `CrcOn` = 1 and `CrcWhiteningType` = 0 (on an SX1262, type `0x06`) |
 | Order | Most significant bit first |
 
 The channel, the power and the duty cycle are those of the [region](../build/regions.md).
@@ -80,8 +81,11 @@ A radio is good for ARIS if it:
 3. can tell whether the channel is busy;
 4. measures the signal of each chunk, because routes are chosen with it. If it only gives RSSI, take away the noise of its bandwidth.
 
-[`sx127x.c`](https://github.com/aris-radio/firmware-core/blob/main/source/sx127x.c) has two examples in one file. Its test,
-[`test_core.c`](https://github.com/aris-radio/firmware-core/blob/main/test/test_core.c), has a model of the chip with its FIFO: write one
+In the firmware, a driver is five functions: `radio_driver_t`, in
+[`arisr_radio.h`](https://github.com/aris-radio/firmware-core/blob/main/include/arisr_radio.h). At the start the firmware asks each driver whether its chip is there.
+[`sx127x.c`](https://github.com/aris-radio/firmware-core/blob/main/source/sx127x.c) and
+[`sx126x.c`](https://github.com/aris-radio/firmware-core/blob/main/source/sx126x.c) are two examples, one of registers and one of commands. Their test,
+[`test_core.c`](https://github.com/aris-radio/firmware-core/blob/main/test/test_core.c), has a model of each chip, and they hear each other: write one
 for yours before you solder anything.
 
 ## Why not a LoRa of our own

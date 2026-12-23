@@ -20,7 +20,7 @@ It happens to everybody. Start at the top and stop at the first line that fits.
 |---|---|
 | The light does not flash | Power. Then load the firmware again |
 | Two flashes a second | It has no network: `arisr config --net-a …` |
-| Five flashes a second, `state no radio` | NSS, SCK, MISO, MOSI, RESET and the supply of the radio, in that order. A radio with an SX1262 is not found either |
+| Five flashes a second, `state no radio` | NSS, SCK, MISO, MOSI, RESET and the supply of the radio, in that order. A radio with an SX1262 also needs its BUSY wire, and firmware 2.3 or newer |
 
 ## Two nodes that do not see each other
 

@@ -80,7 +80,7 @@ They run with AddressSanitizer and UndefinedBehaviorSanitizer: an access out of 
 
 ## Two real binaries in the emulator
 
-[Renode](https://renode.io) runs the binary of the module, instruction by instruction. The project adds a model of the SX1276 and joins two boards through the air. You need Renode 1.16 or newer, `pyserial` and
+[Renode](https://renode.io) runs the binary of the module, instruction by instruction. The project adds models of the SX1276 and the SX1262, and joins two boards through the air. You need Renode 1.16 or newer, `pyserial` and
 `lib-arisr-c` next to `firmware-core`.
 
 ```bash

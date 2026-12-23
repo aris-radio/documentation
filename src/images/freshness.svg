@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">The freshness question</title>
+<desc id="d">After a restart the destination asks the origin whether a message is new or a recording</desc>
+<defs><marker id="ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c2b2a"/></marker><marker id="at" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e69"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9470f"/></marker></defs>
+<rect width="900" height="500" rx="14" fill="#f3f1ea"/>
+<line x1="230" y1="82" x2="230" y2="470" stroke="#b7b8ad" stroke-width="2"/>
+<circle cx="230" cy="56" r="22" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="2"/>
+<text x="230" y="61.94" font-size="17.6" fill="#fff" text-anchor="middle" font-weight="650">A</text>
+<line x1="670" y1="82" x2="670" y2="470" stroke="#b7b8ad" stroke-width="2"/>
+<circle cx="670" cy="56" r="22" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="2"/>
+<text x="670" y="61.94" font-size="17.6" fill="#fff" text-anchor="middle" font-weight="650">B</text>
+<text x="230" y="24" font-size="14" fill="#55645f" text-anchor="middle">origin</text>
+<text x="670" y="24" font-size="14" fill="#55645f" text-anchor="middle">destination, just restarted</text>
+<line x1="230" y1="118" x2="664" y2="118" stroke="#c9470f" stroke-width="2.8" marker-end="url(#ao)"/>
+<text x="450" y="108" font-size="15" fill="#c9470f" text-anchor="middle" font-weight="650">message, counter 5 120</text>
+<rect x="690" y="100" width="190" height="72" rx="8" fill="#fffefa" stroke="#b7b8ad" stroke-width="1.6"/>
+<text x="785" y="124" font-size="14" fill="#1c2b2a" text-anchor="middle" font-weight="650">Below my floor.</text>
+<text x="785" y="144" font-size="14" fill="#1c2b2a" text-anchor="middle">New or recorded?</text>
+<text x="785" y="162" font-size="13" fill="#55645f" text-anchor="middle">Kept, not delivered</text>
+<line x1="670" y1="210" x2="236" y2="210" stroke="#0b6e69" stroke-width="2.8" marker-end="url(#at)"/>
+<text x="450" y="200" font-size="15" fill="#0b6e69" text-anchor="middle" font-weight="650">question (OPT 4), counter 9 001</text>
+<line x1="230" y1="284" x2="664" y2="284" stroke="#0b6e69" stroke-width="2.8" marker-end="url(#at)"/>
+<text x="450" y="274" font-size="15" fill="#0b6e69" text-anchor="middle" font-weight="650">answer: &quot;9 001. On their way: 5 120&quot;</text>
+<rect x="20" y="236" width="190" height="72" rx="8" fill="#fffefa" stroke="#b7b8ad" stroke-width="1.6"/>
+<text x="115" y="260" font-size="14" fill="#1c2b2a" text-anchor="middle">It lists what it has</text>
+<text x="115" y="279" font-size="14" fill="#1c2b2a" text-anchor="middle">really sent and is</text>
+<text x="115" y="298" font-size="14" fill="#1c2b2a" text-anchor="middle">not yet confirmed</text>
+<rect x="690" y="266" width="190" height="72" rx="8" fill="#fffefa" stroke="#b7b8ad" stroke-width="1.6"/>
+<text x="785" y="290" font-size="14" fill="#1c2b2a" text-anchor="middle" font-weight="650">5 120 is listed:</text>
+<text x="785" y="310" font-size="14" fill="#1c2b2a" text-anchor="middle">it is new. Deliver</text>
+<text x="785" y="328" font-size="14" fill="#1c2b2a" text-anchor="middle">and acknowledge</text>
+<line x1="670" y1="372" x2="236" y2="372" stroke="#0b6e69" stroke-width="2.8" stroke-dasharray="7 5" marker-end="url(#at)"/>
+<text x="450" y="362" font-size="15" fill="#0b6e69" text-anchor="middle">acknowledgement of 5 120</text>
+<rect x="250" y="402" width="400" height="62" rx="8" fill="#fffefa" stroke="#c9470f" stroke-width="1.6"/>
+<text x="450" y="427" font-size="14" fill="#1c2b2a" text-anchor="middle">A recorded answer does not work either:</text>
+<text x="450" y="447" font-size="14" fill="#1c2b2a" text-anchor="middle">it carries the counter of an older question.</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Wiring of one node</title>
+<desc id="d">Blue Pill board, SX1276 radio module and USB to serial adapter</desc>
+<defs><marker id="ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c2b2a"/></marker><marker id="at" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e69"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9470f"/></marker></defs>
+<rect width="900" height="640" rx="14" fill="#f3f1ea"/>
+<rect x="360" y="60" width="180" height="500" rx="10" fill="#d3e4e0" stroke="#0b6e69" stroke-width="2.2"/>
+<text x="450" y="92" font-size="18" fill="#1c2b2a" text-anchor="middle" font-weight="650">Blue Pill</text>
+<text x="450" y="113" font-size="13" fill="#55645f" text-anchor="middle">STM32F103C8</text>
+<rect x="40" y="60" width="190" height="390" rx="10" fill="#fffefa" stroke="#1c2b2a" stroke-width="2.2"/>
+<text x="135" y="92" font-size="18" fill="#1c2b2a" text-anchor="middle" font-weight="650">Radio</text>
+<text x="135" y="113" font-size="13" fill="#55645f" text-anchor="middle">SX1276 (RFM95W)</text>
+<line x1="60" y1="58" x2="60" y2="30" stroke="#1c2b2a" stroke-width="2.4"/>
+<circle cx="60" cy="30" r="3.2" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="1"/>
+<path d="M51 22.8Q46.5 30 51 37.2" fill="none" stroke="#c9470f" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M69 22.8Q73.5 30 69 37.2" fill="none" stroke="#c9470f" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M44 17.2Q36.0 30 44 42.8" fill="none" stroke="#c9470f" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M76 17.2Q84.0 30 76 42.8" fill="none" stroke="#c9470f" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="84" y="40" font-size="14" fill="#c9470f" text-anchor="start" font-weight="650">antenna first</text>
+<line x1="230" y1="146" x2="360" y2="146" stroke="#c9470f" stroke-width="3"/>
+<circle cx="230" cy="146" r="5" fill="#c9470f" stroke="#c9470f" stroke-width="2"/>
+<circle cx="360" cy="146" r="5" fill="#c9470f" stroke="#c9470f" stroke-width="2"/>
+<text x="218" y="151" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">3.3V</text>
+<text x="374" y="151" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">3V3</text>
+<line x1="230" y1="182" x2="360" y2="182" stroke="#1c2b2a" stroke-width="3"/>
+<circle cx="230" cy="182" r="5" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="2"/>
+<circle cx="360" cy="182" r="5" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="2"/>
+<text x="218" y="187" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">GND</text>
+<text x="374" y="187" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">GND</text>
+<line x1="230" y1="218" x2="360" y2="218" stroke="#0b6e69" stroke-width="3"/>
+<circle cx="230" cy="218" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<circle cx="360" cy="218" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<text x="218" y="223" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">NSS</text>
+<text x="374" y="223" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">PA4</text>
+<line x1="230" y1="254" x2="360" y2="254" stroke="#0b6e69" stroke-width="3"/>
+<circle cx="230" cy="254" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<circle cx="360" cy="254" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<text x="218" y="259" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">SCK</text>
+<text x="374" y="259" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">PA5</text>
+<line x1="230" y1="290" x2="360" y2="290" stroke="#0b6e69" stroke-width="3"/>
+<circle cx="230" cy="290" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<circle cx="360" cy="290" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<text x="218" y="295" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">MISO</text>
+<text x="374" y="295" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">PA6</text>
+<line x1="230" y1="326" x2="360" y2="326" stroke="#0b6e69" stroke-width="3"/>
+<circle cx="230" cy="326" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<circle cx="360" cy="326" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<text x="218" y="331" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">MOSI</text>
+<text x="374" y="331" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">PA7</text>
+<line x1="230" y1="362" x2="360" y2="362" stroke="#0b6e69" stroke-width="3"/>
+<circle cx="230" cy="362" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<circle cx="360" cy="362" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<text x="218" y="367" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">RESET</text>
+<text x="374" y="367" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">PA3</text>
+<line x1="230" y1="398" x2="360" y2="398" stroke="#0b6e69" stroke-width="3"/>
+<circle cx="230" cy="398" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<circle cx="360" cy="398" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<text x="218" y="403" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">DIO0</text>
+<text x="374" y="403" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">PB0</text>
+<rect x="670" y="170" width="190" height="190" rx="10" fill="#fffefa" stroke="#1c2b2a" stroke-width="2.2"/>
+<text x="765" y="202" font-size="17" fill="#1c2b2a" text-anchor="middle" font-weight="650">USB to serial</text>
+<text x="765" y="223" font-size="13" fill="#c9470f" text-anchor="middle" font-weight="650">set to 3.3 V</text>
+<line x1="540" y1="254" x2="670" y2="254" stroke="#0b6e69" stroke-width="3"/>
+<circle cx="540" cy="254" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<circle cx="670" cy="254" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<text x="526" y="259" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">PA9</text>
+<text x="684" y="259" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">RX</text>
+<line x1="540" y1="290" x2="670" y2="290" stroke="#0b6e69" stroke-width="3"/>
+<circle cx="540" cy="290" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<circle cx="670" cy="290" r="5" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<text x="526" y="295" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">PA10</text>
+<text x="684" y="295" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">TX</text>
+<line x1="540" y1="326" x2="670" y2="326" stroke="#1c2b2a" stroke-width="3"/>
+<circle cx="540" cy="326" r="5" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="2"/>
+<circle cx="670" cy="326" r="5" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="2"/>
+<text x="526" y="331" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">GND</text>
+<text x="684" y="331" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">GND</text>
+<path d="M765 360V398" fill="none" stroke="#1c2b2a" stroke-width="5" stroke-linejoin="round"/>
+<text x="765" y="418" font-size="14" fill="#55645f" text-anchor="middle">to the computer</text>
+<rect x="670" y="456" width="190" height="104" rx="10" fill="#fffefa" stroke="#1c2b2a" stroke-width="2.2"/>
+<text x="765" y="482" font-size="17" fill="#1c2b2a" text-anchor="middle" font-weight="650">ST-Link</text>
+<text x="765" y="501" font-size="12.5" fill="#55645f" text-anchor="middle">only to load the firmware</text>
+<line x1="540" y1="520" x2="670" y2="520" stroke="#1c2b2a" stroke-width="2.4" stroke-dasharray="6 5"/>
+<text x="605" y="510" font-size="13" fill="#55645f" text-anchor="middle">3 wires</text>
+<text x="526" y="525" font-size="15" fill="#1c2b2a" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">SWD</text>
+<text x="765" y="526" font-size="13" fill="#1c2b2a" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">GND</text>
+<text x="765" y="545" font-size="13" fill="#1c2b2a" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">SWDIO SWCLK</text>
+<text x="40" y="482" font-size="13.5" fill="#55645f" text-anchor="start">Between 3.3V and GND, next to the radio:</text>
+<text x="40" y="502" font-size="13.5" fill="#55645f" text-anchor="start">capacitors of 100 nF and 10 µF.</text>
+<text x="40" y="534" font-size="13.5" fill="#55645f" text-anchor="start">Wires of the radio shorter than 10 cm.</text>
+<rect x="40" y="584" width="820" height="36" rx="8" fill="#f5dccf" stroke="#c9470f" stroke-width="1.2"/>
+<text x="450" y="607" font-size="14.5" fill="#1c2b2a" text-anchor="middle">The radio takes 3.3 V, never 5 V. Power each board from one source only: USB or the adapter.</text>
+</svg>

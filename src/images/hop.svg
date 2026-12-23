@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">A message that jumps</title>
+<desc id="d">A cannot reach C. B is in range of both: it receives the message and sends it on. The acknowledgement returns by the same way.</desc>
+<defs><marker id="ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c2b2a"/></marker><marker id="at" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e69"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9470f"/></marker></defs>
+<rect width="900" height="400" rx="14" fill="#f3f1ea"/>
+<clipPath id="c"><rect width="900" height="400" rx="14"/></clipPath><g clip-path="url(#c)"><circle cx="150" cy="190" r="330" fill="#d3e4e0" opacity=".55"/><circle cx="750" cy="190" r="330" fill="#f5dccf" opacity=".5"/></g>
+<text x="30" y="40" font-size="14" fill="#0b6e69" text-anchor="start" font-weight="650">What A reaches</text>
+<text x="870" y="40" font-size="14" fill="#c9470f" text-anchor="end" font-weight="650">What C reaches</text>
+<line x1="182" y1="176" x2="412" y2="176" stroke="#c9470f" stroke-width="3.4" marker-end="url(#ao)"/>
+<line x1="488" y1="176" x2="712" y2="176" stroke="#c9470f" stroke-width="3.4" marker-end="url(#ao)"/>
+<line x1="718" y1="208" x2="488" y2="208" stroke="#0b6e69" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#at)"/>
+<line x1="412" y1="208" x2="188" y2="208" stroke="#0b6e69" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#at)"/>
+<text x="297" y="160" font-size="15" fill="#c9470f" text-anchor="middle" font-weight="650">1  message</text>
+<text x="602" y="160" font-size="15" fill="#c9470f" text-anchor="middle" font-weight="650">2  the same, passed on</text>
+<text x="602" y="234" font-size="15" fill="#0b6e69" text-anchor="middle" font-weight="650">3  &quot;received&quot;</text>
+<text x="297" y="234" font-size="15" fill="#0b6e69" text-anchor="middle" font-weight="650">4  &quot;received&quot;</text>
+<circle cx="150" cy="190" r="30" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="2"/>
+<text x="150" y="198.1" font-size="24.0" fill="#fff" text-anchor="middle" font-weight="650">A</text>
+<rect x="420" y="160" width="60" height="60" rx="4" fill="#fffefa" stroke="#1c2b2a" stroke-width="2.4"/>
+<text x="450" y="198.1" font-size="24.0" fill="#1c2b2a" text-anchor="middle" font-weight="650">B</text>
+<circle cx="750" cy="190" r="30" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="2"/>
+<text x="750" y="198.1" font-size="24.0" fill="#fff" text-anchor="middle" font-weight="650">C</text>
+<text x="150" y="262" font-size="15" fill="#55645f" text-anchor="middle">origin</text>
+<text x="450" y="262" font-size="15" fill="#55645f" text-anchor="middle">in range of both</text>
+<text x="750" y="262" font-size="15" fill="#55645f" text-anchor="middle">destination</text>
+<rect x="130" y="312" width="640" height="54" rx="8" fill="#fffefa" stroke="#b7b8ad" stroke-width="1.6"/>
+<text x="450" y="345" font-size="15" fill="#1c2b2a" text-anchor="middle">A and C never hear each other. B needs no order: it learnt the way by itself.</text>
+</svg>

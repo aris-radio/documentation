@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Repetition at each hop</title>
+<desc id="d">Whoever sends a chunk listens to the next node passing it on. If it does not hear it, it repeats</desc>
+<defs><marker id="ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c2b2a"/></marker><marker id="at" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e69"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9470f"/></marker></defs>
+<rect width="900" height="470" rx="14" fill="#f3f1ea"/>
+<line x1="150" y1="72" x2="150" y2="450" stroke="#b7b8ad" stroke-width="2"/>
+<circle cx="150" cy="46" r="22" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="2"/>
+<text x="150" y="51.94" font-size="17.6" fill="#fff" text-anchor="middle" font-weight="650">A</text>
+<line x1="450" y1="72" x2="450" y2="450" stroke="#b7b8ad" stroke-width="2"/>
+<rect x="428" y="24" width="44" height="44" rx="4" fill="#fffefa" stroke="#1c2b2a" stroke-width="2.4"/>
+<text x="450" y="51.94" font-size="17.6" fill="#1c2b2a" text-anchor="middle" font-weight="650">B</text>
+<line x1="750" y1="72" x2="750" y2="450" stroke="#b7b8ad" stroke-width="2"/>
+<circle cx="750" cy="46" r="22" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="2"/>
+<text x="750" y="51.94" font-size="17.6" fill="#fff" text-anchor="middle" font-weight="650">C</text>
+<line x1="150" y1="104" x2="444" y2="104" stroke="#c9470f" stroke-width="2.8" marker-end="url(#ao)"/>
+<text x="300" y="94" font-size="14.5" fill="#c9470f" text-anchor="middle" font-weight="650">chunk, NEXT = B</text>
+<line x1="450" y1="150" x2="744" y2="150" stroke="#c9470f" stroke-width="2.8" marker-end="url(#ao)"/>
+<text x="600" y="140" font-size="14.5" fill="#c9470f" text-anchor="middle" font-weight="650">the same, R = B</text>
+<line x1="450" y1="150" x2="158" y2="150" stroke="#0b6e69" stroke-width="2" stroke-dasharray="3 5" marker-end="url(#at)"/>
+<text x="300" y="172" font-size="14" fill="#0b6e69" text-anchor="middle">A hears it too: B has it</text>
+<line x1="750" y1="212" x2="456" y2="212" stroke="#0b6e69" stroke-width="2.6" stroke-dasharray="7 5" marker-end="url(#at)"/>
+<text x="600" y="202" font-size="14.5" fill="#0b6e69" text-anchor="middle" font-weight="650">acknowledgement</text>
+<line x1="450" y1="246" x2="156" y2="246" stroke="#0b6e69" stroke-width="2.6" stroke-dasharray="7 5" marker-end="url(#at)"/>
+<text x="300" y="236" font-size="14.5" fill="#0b6e69" text-anchor="middle" font-weight="650">acknowledgement</text>
+<line x1="20" y1="284" x2="880" y2="284" stroke="#b7b8ad" stroke-width="1.5"/>
+<text x="28" y="308" font-size="14" fill="#c9470f" text-anchor="start" font-weight="650">When it is lost</text>
+<line x1="150" y1="338" x2="300" y2="338" stroke="#c9470f" stroke-width="2.8"/>
+<path d="M300 328L320 348M320 328L300 348" fill="none" stroke="#c9470f" stroke-width="3" stroke-linejoin="round"/>
+<text x="225" y="328" font-size="14" fill="#c9470f" text-anchor="middle">chunk</text>
+<text x="162" y="366" font-size="13.5" fill="#55645f" text-anchor="start" font-style="italic">silence</text>
+<line x1="150" y1="396" x2="444" y2="396" stroke="#c9470f" stroke-width="2.8" marker-end="url(#ao)"/>
+<text x="300" y="386" font-size="14.5" fill="#c9470f" text-anchor="middle" font-weight="650">the same bytes again</text>
+<text x="470" y="340" font-size="14" fill="#1c2b2a" text-anchor="start">Up to three times in total.</text>
+<text x="470" y="362" font-size="14" fill="#1c2b2a" text-anchor="start">Two chunks in a row without</text>
+<text x="470" y="382" font-size="14" fill="#1c2b2a" text-anchor="start">confirmation: the link is broken,</text>
+<text x="470" y="402" font-size="14" fill="#1c2b2a" text-anchor="start">and A looks for another way.</text>
+</svg>

@@ -1,0 +1,135 @@
+/* Look of ARIS Radio over the default theme of mdBook. Ink #1c2b2a, teal #0b6e69, orange #c9470f, paper #f3f1ea */
+:root {
+    --content-max-width: 760px;
+    --sidebar-target-width: 310px;
+    --mono-font: ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+}
+.light, html:not(.js) {
+    --bg: #fbfaf6;
+    --fg: #1c2b2a;
+    --sidebar-bg: #f3f1ea;
+    --sidebar-fg: #33433f;
+    --sidebar-non-existant: #83938a;
+    --sidebar-active: #0b6e69;
+    --sidebar-spacer: #dcd9cd;
+    --sidebar-header-border-color: #c9470f;
+    --scrollbar: #a9ada0;
+    --icons: #6d7b75;
+    --icons-hover: #0b6e69;
+    --links: #0b6e69;
+    --inline-code-color: #1c2b2a;
+    --theme-popup-bg: #fbfaf6;
+    --theme-popup-border: #dcd9cd;
+    --theme-hover: #e9e6db;
+    --quote-bg: #f3f1ea;
+    --quote-border: #dcd9cd;
+    --table-border-color: #dcd9cd;
+    --table-header-bg: #ebe8dd;
+    --table-alternate-bg: #f6f4ed;
+    --searchbar-bg: #fffefa;
+    --searchbar-border-color: #b7b8ad;
+    --search-mark-bg: #f5c9ae;
+    --blockquote-note-color: #0b6e69;
+    --blockquote-tip-color: #0b6e69;
+    --blockquote-important-color: #1c2b2a;
+    --blockquote-warning-color: #c9470f;
+    --blockquote-caution-color: #b3202c;
+    --aris-accent: #c9470f;
+    --aris-soft: #f3f1ea;
+    --aris-line: #dcd9cd;
+    --aris-logo: url("../images/logo-light.svg");
+}
+.navy {
+    --bg: #14201f;
+    --fg: #d5dcd6;
+    --sidebar-bg: #0f1918;
+    --sidebar-fg: #b9c5be;
+    --sidebar-non-existant: #63756e;
+    --sidebar-active: #6fd0c4;
+    --sidebar-spacer: #263534;
+    --sidebar-header-border-color: #ef8a56;
+    --icons: #7f928a;
+    --icons-hover: #6fd0c4;
+    --links: #6fd0c4;
+    --inline-code-color: #e8dfcf;
+    --theme-popup-bg: #0f1918;
+    --theme-popup-border: #2d3e3c;
+    --theme-hover: #1c2b2a;
+    --quote-bg: #1c2b2a;
+    --quote-border: #2d3e3c;
+    --table-border-color: #2d3e3c;
+    --table-header-bg: #22332f;
+    --table-alternate-bg: #182625;
+    --searchbar-bg: #1c2b2a;
+    --searchbar-fg: #d5dcd6;
+    --searchbar-border-color: #3d504c;
+    --search-mark-bg: #ef8a56;
+    --blockquote-note-color: #6fd0c4;
+    --blockquote-tip-color: #6fd0c4;
+    --blockquote-important-color: #d5dcd6;
+    --blockquote-warning-color: #ef8a56;
+    --blockquote-caution-color: #ff8088;
+    --aris-accent: #ef8a56;
+    --aris-soft: #1c2b2a;
+    --aris-line: #2d3e3c;
+    --aris-logo: url("../images/logo-dark.svg");
+}
+.rust, .coal, .ayu { --aris-accent: #ef8a56; --aris-soft: transparent; --aris-line: #7f928a; --aris-logo: url("../images/logo-dark.svg"); }
+.rust { --aris-accent: #a8390a; --aris-logo: url("../images/logo-light.svg"); }
+.rust .sidebar { --aris-logo: url("../images/logo-dark.svg"); }
+
+html { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+.content main { line-height: 1.65; }
+.content main p, .content main li { text-wrap: pretty; }
+.content main a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.content main a.header { text-decoration: none; }
+.content h1, .content h2, .content h3 { line-height: 1.25; letter-spacing: -0.012em; text-wrap: balance; }
+.content h1 { font-size: 2.35em; margin-block: 0.7em 0.9em; }
+.content h1::after { content: ""; display: block; width: 56px; height: 4px; margin-top: 16px; border-radius: 2px; background: var(--aris-accent); }
+.content h2 { margin-top: 2.2em; }
+.content img { display: block; margin: 1.6em auto; border-radius: 10px; }
+
+/* Logo over the index */
+.sidebar .sidebar-scrollbox::before {
+    content: ""; display: block; height: 26px; margin: 14px 10px 26px;
+    background: var(--aris-logo) left center / contain no-repeat;
+}
+.sidebar .part-title { color: var(--aris-accent); font-size: 0.82em; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+
+/* Code */
+.content pre > code { border: 1px solid var(--aris-line); border-radius: 8px; padding: 14px 16px; line-height: 1.5; }
+.light .hljs, html:not(.js) .hljs { background: #f3f1ea; }
+.navy .hljs { background: #0f1918; }
+:not(pre) > .hljs { padding: 0.1em 0.35em; border-radius: 4px; }
+
+/* Tables: scroll by themselves on a phone */
+.content table { width: 100%; font-size: 0.95em; }
+.content table thead th { text-align: start; }
+.content table td { vertical-align: top; }
+.table-wrapper { overflow-x: auto; }
+
+/* Boxes */
+.try, .see { margin: 1.6em 0; padding: 2px 20px 6px; border-radius: 10px; border: 1px solid var(--aris-line); background: var(--aris-soft); }
+.try::before, .see::before { display: block; margin-top: 14px; font-weight: 700; font-size: 0.85em; letter-spacing: 0.04em; text-transform: uppercase; }
+.try { border-inline-start: 4px solid var(--aris-accent); }
+.try::before { content: "Try this"; color: var(--aris-accent); }
+.see { border-inline-start: 4px solid var(--links); }
+.see::before { content: "What you should see"; color: var(--links); }
+.see pre > code { background: transparent; border: 0; padding: 0; }
+
+/* The three doors of the introduction */
+.doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 1.8em 0; }
+.content main .doors a { display: block; padding: 16px 18px; border: 1px solid var(--aris-line); border-top: 4px solid var(--links); border-radius: 10px; background: var(--aris-soft); color: var(--fg); text-decoration: none; }
+.content main .doors a:hover, .content main .doors a:focus-visible { border-color: var(--aris-accent); }
+.doors strong { display: block; font-size: 1.1em; margin-bottom: 4px; color: var(--links); }
+
+@media (max-width: 620px) {
+    .content h1 { font-size: 1.85em; }
+    .try, .see { padding-inline: 14px; }
+}
+@media print { .try, .see, .doors a { break-inside: avoid; } }
+
+/* A flag such as --power must not break after its first hyphen */
+:not(pre) > code { white-space: nowrap; }
+@media (max-width: 620px) { :not(pre) > code { white-space: normal; overflow-wrap: anywhere; } }
+.see pre, .see pre > code { background: transparent !important; }

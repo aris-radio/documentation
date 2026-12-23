@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">The four roles</title>
+<desc id="d">Node, relay, repeater and courier</desc>
+<defs><marker id="ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c2b2a"/></marker><marker id="at" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e69"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9470f"/></marker></defs>
+<rect width="900" height="420" rx="14" fill="#f3f1ea"/>
+<rect x="28" y="40" width="202" height="340" rx="10" fill="#fffefa" stroke="#b7b8ad" stroke-width="1.6"/>
+<circle cx="129" cy="112" r="32" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="2"/>
+<text x="129" y="120.64" font-size="25.6" fill="#fff" text-anchor="middle" font-weight="650">N</text>
+<text x="129" y="195" font-size="20" fill="#1c2b2a" text-anchor="middle" font-weight="650">Node</text>
+<text x="129" y="228" font-size="14" fill="#55645f" text-anchor="middle">Sends and receives.</text>
+<text x="129" y="249" font-size="14" fill="#55645f" text-anchor="middle">It also forwards for others</text>
+<text x="129" y="270" font-size="14" fill="#55645f" text-anchor="middle">unless you tell it not to.</text>
+<rect x="44" y="318" width="170" height="36" rx="18" fill="#d3e4e0" stroke="#0b6e69" stroke-width="1.2"/>
+<text x="129" y="341" font-size="13.5" fill="#1c2b2a" text-anchor="middle">has the key</text>
+<rect x="242" y="40" width="202" height="340" rx="10" fill="#fffefa" stroke="#b7b8ad" stroke-width="1.6"/>
+<rect x="311" y="80" width="64" height="64" rx="4" fill="#fffefa" stroke="#1c2b2a" stroke-width="2.4"/>
+<text x="343" y="120.64" font-size="25.6" fill="#1c2b2a" text-anchor="middle" font-weight="650">R</text>
+<text x="343" y="195" font-size="20" fill="#1c2b2a" text-anchor="middle" font-weight="650">Relay</text>
+<text x="343" y="228" font-size="14" fill="#55645f" text-anchor="middle">Sends nothing of its own.</text>
+<text x="343" y="249" font-size="14" fill="#55645f" text-anchor="middle">Knows the routes and</text>
+<text x="343" y="270" font-size="14" fill="#55645f" text-anchor="middle">forwards along them.</text>
+<rect x="258" y="318" width="170" height="36" rx="18" fill="#d3e4e0" stroke="#0b6e69" stroke-width="1.2"/>
+<text x="343" y="341" font-size="13.5" fill="#1c2b2a" text-anchor="middle">has the key</text>
+<rect x="456" y="40" width="202" height="340" rx="10" fill="#fffefa" stroke="#b7b8ad" stroke-width="1.6"/>
+<path d="M557 70.4L598.6 112L557 153.6L515.4 112z" fill="#fffefa" stroke="#1c2b2a" stroke-width="2.4"/>
+<text x="557" y="120.64" font-size="25.6" fill="#1c2b2a" text-anchor="middle" font-weight="650">P</text>
+<text x="557" y="195" font-size="20" fill="#1c2b2a" text-anchor="middle" font-weight="650">Repeater</text>
+<text x="557" y="228" font-size="14" fill="#55645f" text-anchor="middle">Repeats every valid chunk</text>
+<text x="557" y="249" font-size="14" fill="#55645f" text-anchor="middle">of its network once.</text>
+<text x="557" y="270" font-size="14" fill="#55645f" text-anchor="middle">Knows no routes.</text>
+<rect x="472" y="318" width="170" height="36" rx="18" fill="#f5dccf" stroke="#c9470f" stroke-width="1.2"/>
+<text x="557" y="341" font-size="13.5" fill="#1c2b2a" text-anchor="middle">needs it only to filter</text>
+<rect x="670" y="40" width="202" height="340" rx="10" fill="#fffefa" stroke="#b7b8ad" stroke-width="1.6"/>
+<circle cx="771" cy="112" r="32" fill="#c9470f" stroke="#c9470f" stroke-width="2"/>
+<text x="771" y="120.64" font-size="25.6" fill="#fff" text-anchor="middle" font-weight="650">C</text>
+<text x="771" y="195" font-size="20" fill="#1c2b2a" text-anchor="middle" font-weight="650">Courier</text>
+<text x="771" y="228" font-size="14" fill="#55645f" text-anchor="middle">Belongs to two networks.</text>
+<text x="771" y="249" font-size="14" fill="#55645f" text-anchor="middle">Carries messages from one</text>
+<text x="771" y="270" font-size="14" fill="#55645f" text-anchor="middle">to the other.</text>
+<rect x="686" y="318" width="170" height="36" rx="18" fill="#d3e4e0" stroke="#0b6e69" stroke-width="1.2"/>
+<text x="771" y="341" font-size="13.5" fill="#1c2b2a" text-anchor="middle">has both keys</text>
+</svg>

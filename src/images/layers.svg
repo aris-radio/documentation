@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Layers of the system</title>
+<desc id="d">Application, host driver, host interface, module firmware, network layer, radio</desc>
+<defs><marker id="ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c2b2a"/></marker><marker id="at" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e69"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9470f"/></marker></defs>
+<rect width="900" height="520" rx="14" fill="#f3f1ea"/>
+<rect x="60" y="30" width="560" height="58" rx="8" fill="#fffefa" stroke="#1c2b2a" stroke-width="1.6"/>
+<text x="340" y="57" font-size="17" fill="#1c2b2a" text-anchor="middle" font-weight="650">Your application</text>
+<text x="340" y="77" font-size="13.5" fill="#55645f" text-anchor="middle">Python, C, an Arduino sketch, the command line</text>
+<rect x="60" y="100" width="560" height="58" rx="8" fill="#fffefa" stroke="#1c2b2a" stroke-width="1.6"/>
+<text x="340" y="127" font-size="17" fill="#1c2b2a" text-anchor="middle" font-weight="650">Host driver</text>
+<text x="340" y="147" font-size="13.5" fill="#55645f" text-anchor="middle">arisr (Python)  or  arisr.h (C)</text>
+<line x1="340" y1="162" x2="340" y2="204" stroke="#c9470f" stroke-width="3" marker-end="url(#ao)" marker-start="url(#ao)"/>
+<text x="360" y="189" font-size="14.5" fill="#c9470f" text-anchor="start" font-weight="650">host interface: USB serial or SPI</text>
+<rect x="40" y="210" width="600" height="282" rx="12" fill="#d3e4e0" stroke="#0b6e69" stroke-width="2"/>
+<text x="60" y="236" font-size="13" fill="#0b6e69" text-anchor="start" font-weight="650">MODULE</text>
+<rect x="60" y="248" width="560" height="52" rx="8" fill="#fffefa" stroke="#0b6e69" stroke-width="1.6"/>
+<text x="340" y="270" font-size="16" fill="#1c2b2a" text-anchor="middle" font-weight="650">Application of the module</text>
+<text x="340" y="289" font-size="13.5" fill="#55645f" text-anchor="middle">commands, configuration, lights, recovery of the radio</text>
+<rect x="60" y="308" width="560" height="52" rx="8" fill="#fffefa" stroke="#0b6e69" stroke-width="1.6"/>
+<text x="340" y="330" font-size="16" fill="#1c2b2a" text-anchor="middle" font-weight="650">Network layer</text>
+<text x="340" y="349" font-size="13.5" fill="#55645f" text-anchor="middle">discovery, routes, acknowledgements, fragments, couriers</text>
+<rect x="60" y="368" width="560" height="52" rx="8" fill="#fffefa" stroke="#0b6e69" stroke-width="1.6"/>
+<text x="340" y="390" font-size="16" fill="#1c2b2a" text-anchor="middle" font-weight="650">Chunks and cryptography</text>
+<text x="340" y="409" font-size="13.5" fill="#55645f" text-anchor="middle">fields, CRC, AES-128-GCM, keys</text>
+<rect x="60" y="428" width="560" height="48" rx="8" fill="#1c2b2a" stroke="#1c2b2a" stroke-width="1.6"/>
+<text x="340" y="457" font-size="16" fill="#fff" text-anchor="middle" font-weight="650">Microcontroller and radio chip</text>
+<line x1="646" y1="125" x2="672" y2="125" stroke="#b7b8ad" stroke-width="1.6"/>
+<text x="680" y="130" font-size="14" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">lib-arisr-c</text>
+<line x1="646" y1="271" x2="672" y2="271" stroke="#b7b8ad" stroke-width="1.6"/>
+<text x="680" y="276" font-size="14" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">firmware-core</text>
+<line x1="646" y1="331" x2="672" y2="331" stroke="#b7b8ad" stroke-width="1.6"/>
+<text x="680" y="336" font-size="14" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">lib-protoarisr-c</text>
+<line x1="646" y1="391" x2="672" y2="391" stroke="#b7b8ad" stroke-width="1.6"/>
+<text x="680" y="396" font-size="14" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">lib-protoarisr-c</text>
+<line x1="646" y1="441" x2="672" y2="441" stroke="#b7b8ad" stroke-width="1.6"/>
+<text x="680" y="446" font-size="14" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">firmware-stm32f1xx, f4xx</text>
+<line x1="646" y1="463" x2="672" y2="463" stroke="#b7b8ad" stroke-width="1.6"/>
+<text x="680" y="468" font-size="14" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">hardware-stm32f4xx</text>
+<text x="680" y="60" font-size="13" fill="#55645f" text-anchor="start" font-weight="650">Repository</text>
+</svg>

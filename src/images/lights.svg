@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">What the status light says</title>
+<desc id="d">One short flash every two seconds: running. Two per second: no network configured. Five per second: no radio found.</desc>
+<defs><marker id="ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c2b2a"/></marker><marker id="at" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e69"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9470f"/></marker></defs>
+<rect width="900" height="300" rx="14" fill="#f3f1ea"/>
+<circle cx="50" cy="62" r="12" fill="#0b6e69" stroke="#0b6e69" stroke-width="2"/>
+<text x="78" y="59" font-size="16" fill="#1c2b2a" text-anchor="start" font-weight="650">Running</text>
+<text x="78" y="79" font-size="14" fill="#55645f" text-anchor="start">one flash every 2 s</text>
+<line x1="290" y1="76" x2="860" y2="76" stroke="#b7b8ad" stroke-width="1.6"/>
+<rect x="290" y="48" width="5" height="28" fill="#0b6e69"/>
+<rect x="480" y="48" width="5" height="28" fill="#0b6e69"/>
+<rect x="670" y="48" width="5" height="28" fill="#0b6e69"/>
+<circle cx="50" cy="134" r="12" fill="#c9470f" stroke="#c9470f" stroke-width="2"/>
+<text x="78" y="131" font-size="16" fill="#1c2b2a" text-anchor="start" font-weight="650">No network yet</text>
+<text x="78" y="151" font-size="14" fill="#55645f" text-anchor="start">two flashes a second</text>
+<line x1="290" y1="148" x2="860" y2="148" stroke="#b7b8ad" stroke-width="1.6"/>
+<rect x="290" y="120" width="5" height="28" fill="#c9470f"/>
+<rect x="337.5" y="120" width="5" height="28" fill="#c9470f"/>
+<rect x="385.0" y="120" width="5" height="28" fill="#c9470f"/>
+<rect x="432.5" y="120" width="5" height="28" fill="#c9470f"/>
+<rect x="480.0" y="120" width="5" height="28" fill="#c9470f"/>
+<rect x="527.5" y="120" width="5" height="28" fill="#c9470f"/>
+<rect x="575.0" y="120" width="5" height="28" fill="#c9470f"/>
+<rect x="622.5" y="120" width="5" height="28" fill="#c9470f"/>
+<rect x="670.0" y="120" width="5" height="28" fill="#c9470f"/>
+<rect x="717.5" y="120" width="5" height="28" fill="#c9470f"/>
+<rect x="765.0" y="120" width="5" height="28" fill="#c9470f"/>
+<rect x="812.5" y="120" width="5" height="28" fill="#c9470f"/>
+<circle cx="50" cy="206" r="12" fill="#c9470f" stroke="#c9470f" stroke-width="2"/>
+<text x="78" y="203" font-size="16" fill="#1c2b2a" text-anchor="start" font-weight="650">No radio found</text>
+<text x="78" y="223" font-size="14" fill="#55645f" text-anchor="start">five flashes a second</text>
+<line x1="290" y1="220" x2="860" y2="220" stroke="#b7b8ad" stroke-width="1.6"/>
+<rect x="290" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="309.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="328.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="347.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="366.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="385.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="404.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="423.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="442.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="461.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="480.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="499.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="518.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="537.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="556.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="575.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="594.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="613.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="632.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="651.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="670.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="689.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="708.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="727.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="746.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="765.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="784.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="803.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="822.0" y="192" width="5" height="28" fill="#c9470f"/>
+<rect x="841.0" y="192" width="5" height="28" fill="#c9470f"/>
+<text x="290" y="256" font-size="13" fill="#55645f" text-anchor="middle">0 s</text>
+<text x="385" y="256" font-size="13" fill="#55645f" text-anchor="middle">1 s</text>
+<text x="480" y="256" font-size="13" fill="#55645f" text-anchor="middle">2 s</text>
+<text x="575" y="256" font-size="13" fill="#55645f" text-anchor="middle">3 s</text>
+<text x="670" y="256" font-size="13" fill="#55645f" text-anchor="middle">4 s</text>
+<text x="765" y="256" font-size="13" fill="#55645f" text-anchor="middle">5 s</text>
+<text x="860" y="256" font-size="13" fill="#55645f" text-anchor="middle">6 s</text>
+<text x="450" y="284" font-size="13" fill="#55645f" text-anchor="middle">Each flash lasts 0.05 seconds</text>
+</svg>

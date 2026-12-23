@@ -1,0 +1,28 @@
+name: book
+on: { push: {}, pull_request: {} }
+permissions: { contents: read }
+env: { MDBOOK: 0.5.4 }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        id: mdbook
+        with: { path: ~/.cargo/bin/mdbook, key: 'mdbook-${{ env.MDBOOK }}-${{ runner.os }}' }
+      - if: steps.mdbook.outputs.cache-hit != 'true'
+        run: rustup toolchain install stable --profile minimal && cargo +stable install mdbook --version "$MDBOOK" --locked
+      - run: python3 tools/check-links.py
+      - run: ~/.cargo/bin/mdbook build
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with: { path: book }
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

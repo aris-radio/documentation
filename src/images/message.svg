@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">A message seen as an envelope</title>
+<desc id="d">Outside: network, from, to, number, readable by anybody. Inside: the content, locked. A seal shows whether something was changed.</desc>
+<defs><marker id="ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c2b2a"/></marker><marker id="at" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e69"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9470f"/></marker></defs>
+<rect width="900" height="380" rx="14" fill="#f3f1ea"/>
+<rect x="50" y="60" width="470" height="260" rx="10" fill="#fffefa" stroke="#1c2b2a" stroke-width="2.2"/>
+<text x="76" y="98" font-size="13" fill="#55645f" text-anchor="start" font-weight="650">OUTSIDE, readable by anybody</text>
+<text x="76" y="128" font-size="15" fill="#55645f" text-anchor="start">Network</text>
+<text x="160" y="128" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">ARIS</text>
+<text x="76" y="154" font-size="15" fill="#55645f" text-anchor="start">From</text>
+<text x="160" y="154" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">b2:ab:fe:75:4f:e8</text>
+<text x="76" y="180" font-size="15" fill="#55645f" text-anchor="start">To</text>
+<text x="160" y="180" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">46:c7:cc:09:33:2e</text>
+<text x="76" y="206" font-size="15" fill="#55645f" text-anchor="start">Number</text>
+<text x="160" y="206" font-size="15" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">1 473 721 040</text>
+<rect x="76" y="226" width="418" height="72" rx="6" fill="#d3e4e0" stroke="#0b6e69" stroke-width="1.6"/>
+<text x="96" y="255" font-size="13" fill="#0b6e69" text-anchor="start" font-weight="650">INSIDE, locked with the network key</text>
+<text x="96" y="281" font-size="17" fill="#1c2b2a" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">door open</text>
+<circle cx="494" cy="226" r="24" fill="#c9470f" stroke="#c9470f" stroke-width="2"/>
+<text x="494" y="231" font-size="13" fill="#fff" text-anchor="middle" font-weight="650">seal</text>
+<text x="560" y="92" font-size="16" fill="#1c2b2a" text-anchor="start" font-weight="650">Who can read what</text>
+<text x="560" y="115" font-size="14" fill="#55645f" text-anchor="start">Anybody who listens sees who talks to</text>
+<text x="560" y="134" font-size="14" fill="#55645f" text-anchor="start">whom. Only your network reads the content.</text>
+<text x="560" y="178" font-size="16" fill="#1c2b2a" text-anchor="start" font-weight="650">The number</text>
+<text x="560" y="201" font-size="14" fill="#55645f" text-anchor="start">It only goes up. A copy sent again later</text>
+<text x="560" y="220" font-size="14" fill="#55645f" text-anchor="start">has an old number and is refused.</text>
+<text x="560" y="264" font-size="16" fill="#1c2b2a" text-anchor="start" font-weight="650">The seal</text>
+<text x="560" y="287" font-size="14" fill="#55645f" text-anchor="start">Changing one letter breaks it. The message</text>
+<text x="560" y="306" font-size="14" fill="#55645f" text-anchor="start">is thrown away.</text>
+</svg>

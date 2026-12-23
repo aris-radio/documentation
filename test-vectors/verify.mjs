@@ -32,3 +32,12 @@ for (const name of ['chunk_from_origin', 'chunk_from_relay']) {
   assert.equal(ctr.readUInt32BE(), v.counter);
   console.log(`${name}: correct`);
 }
+
+const d = un(v.aris_data.hex), got = [];                           // ARIS Data: quantity, size and channel, value
+for (let i = 0; i < d.length;) {
+  const n = (d[i + 1] >> 5) + 1, at = i + 2;
+  got.push([d[i], d[i + 1] & 31, d[i] === 48 ? `${d.readInt32BE(at)},${d.readInt32BE(at + 4)}` : d.readIntBE(at, n)]);
+  i = at + n;
+}
+assert.deepEqual(got, v.aris_data.values);
+console.log('aris_data: correct');

@@ -1,0 +1,30 @@
+[book]
+title = "The ARIS Radio Book"
+description = "Devices of different makers that talk by radio, without Internet, operators or gateways: from the first message to the full specification."
+authors = ["ARIS Alliance"]
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+additional-css = ["theme/aris.css"]
+site-url = "/documentation/"
+git-repository-url = "https://github.com/aris-radio/documentation"
+edit-url-template = "https://github.com/aris-radio/documentation/edit/main/{path}"
+smart-punctuation = false
+
+[output.html.search]
+limit-results = 20
+boost-title = 3
+boost-hierarchy = 2
+
+[output.html.playground]
+runnable = false
+
+[output.html.print]
+enable = true

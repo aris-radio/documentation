@@ -1,0 +1,6 @@
+{
+  "about": "Blocks of private types of ARIS messages (0x0100 to 0xFEFF), one per manufacturer. Being here is free and is not a certification.",
+  "blocks": [
+    { "from": "0x0100", "to": "0x01FF", "name": "ARIS Radio", "url": "https://github.com/aris-radio" }
+  ]
+}

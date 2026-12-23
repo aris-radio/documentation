@@ -8,6 +8,7 @@ says how it works; the code is in the other repositories of [aris-radio](https:/
 | [PROTOCOL.md](PROTOCOL.md) | The specification of version 3: write a compatible implementation from it |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | How the pieces fit, and how to go from the source to two modules that talk |
 | [SECURITY.md](SECURITY.md) | What the protocol protects, what it does not, and the rules for keys |
+| [FIRST-RADIO.md](FIRST-RADIO.md) | Two development boards: wiring, first contact, measuring range |
 | [THESIS.md](THESIS.md) | From the thesis to this implementation: what was done, changed or left out |
 | [test-vectors/](test-vectors/) | Encoded chunks to check another implementation |
 

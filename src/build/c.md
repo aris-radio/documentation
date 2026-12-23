@@ -15,7 +15,7 @@ make
 <div class="see">
 
 ```text
-firmware 2.2.0, state 0, 868.300 MHz SF7
+firmware 2.3.0, state 0, 868.300 MHz SF7
 b2:ab:fe:75:4f:e8: reading 1
 ```
 

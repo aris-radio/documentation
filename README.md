@@ -26,7 +26,7 @@ The book of an open standard. Free to read, to use and to build.</p>
 | Part | Checked | Not checked |
 |---|---|---|
 | Protocol and network | Unit tests, random input, simulated networks of up to 100 nodes | Real radio links |
-| Firmware F103 and F411 (2.2.0, pre-release) | The real binaries, two boards at a time, in an emulator | Physical boards, SPI host port, power consumption |
+| Firmware F103 and F411 (2.3.0, pre-release) | The real binaries, two boards at a time, in an emulator | Physical boards, SPI host port, power consumption |
 | Boards | Electrical and design rules, by the tools | Never built, not on sale, no certification |
 | Host drivers | Against the emulated firmware, unit tests | Windows with the C driver, Arduino example |
 

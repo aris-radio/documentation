@@ -49,8 +49,8 @@ Check each line twice, with this list:
 
 ### With an SX1262
 
-It works from version 2.3 of the firmware, **tested in an emulator only**. Until 2.3 is among the releases, you have to build it yourself. The firmware finds out which chip
-there is: you configure nothing. The wires are the same, except these two:
+It works from version 2.3 of the firmware, **tested in an emulator only**. The firmware finds out which chip there is: you
+configure nothing. The wires are the same, except these two:
 
 | Radio | Board |
 |---|---|

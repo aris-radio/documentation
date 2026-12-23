@@ -1,6 +1,22 @@
 # When it does not work
 
-It happens to everybody. Start at the top and stop at the first line that fits.
+It happens to everybody. Connect the nodes to the computer, all that you have, and let the tool look first:
+
+```bash
+arisr doctor
+```
+
+It asks each node how it is, compares them, and says what is wrong and what to do. It does not transmit and it changes nothing. For example, with two nodes that have different keys:
+
+```text
+  ok    radio found: KR920, 922.100 MHz, SF7
+  note  it hears chunks and accepts none
+        -> the key is different: write it again in all the nodes
+```
+
+If it does not know `doctor`, update the tool: `git -C lib-arisr-c pull` and `pip install ./lib-arisr-c/python`.
+
+For everything else, start at the top and stop at the first line that fits.
 
 ## The computer and the node
 

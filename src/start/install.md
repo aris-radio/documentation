@@ -60,10 +60,9 @@ arisr --help
 
 ```text
 usage: arisr [-h] [-p PORT]
-             {info,peers,stats,listen,monitor,keygen,send,range,rekey,config}
-             ...
+             {doctor,info,peers,stats,listen,monitor,keygen,send,measure,bridge,range,rekey,config} ...
 
-Talk to an ARISR LoRa module
+Talk to an ARISR radio module
 ```
 
 and the list of orders. If the terminal says that it does not know `arisr`, the `activate` line is missing.

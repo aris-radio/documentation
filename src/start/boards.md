@@ -3,6 +3,11 @@
 The ARIS family has four boards. All of them run the same firmware and speak the same language, so you can mix them. They differ in
 size and in what they have around the radio.
 
+| | |
+|---|---|
+| ![ARIS Edu](../images/board-edu.jpg) | ![ARIS Classic](../images/board-classic.jpg) |
+| ![ARIS Mini](../images/board-mini.jpg) | ![ARIS Nano](../images/board-nano.jpg) |
+
 | Board | Choose it if | What sets it apart |
 |---|---|---|
 | **Edu** | You are starting, or you teach | Big buttons and lights marked with icons, a sensor of temperature and humidity, a place for a small screen |
@@ -11,7 +16,7 @@ size and in what they have around the radio.
 | **Nano** | You design your own product | As small as reasonable. It is soldered onto another board |
 
 > [!IMPORTANT]
-> The four are **designed, not built, and not on sale**. This table helps you to choose when they exist. If you want something in
+> The four are **designed, not built, and not on sale**. The pictures are drawn by the computer. This table helps you to choose when they exist. If you want something in
 > your hands today, go to [Building your first two nodes](first-boards.md).
 
 ## Three questions that decide
@@ -38,5 +43,7 @@ Each part of the world has its own radio bands. The radio and the antenna are bo
 
 All the nodes of a network must be of the same band. If your country is not here, look up its rules before buying. More detail in
 [Regions and duty cycle](../build/regions.md).
+
+The complete designs are in [`hardware`](https://github.com/aris-radio/hardware).
 
 Next: [following without hardware](simulator.md), or straight to [the antenna](antenna.md) if you have the parts.

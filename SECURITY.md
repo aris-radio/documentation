@@ -6,7 +6,8 @@
 |---|---|
 | Reading messages | AES-128-GCM |
 | Altering content, origin, destination or message number | Authentication tag over all of them |
-| Recording a chunk and sending it again | Counter and window for each origin |
+| Recording a chunk and sending it again | Counter and window for each origin; after a restart, a floor in permanent memory and a question to the origin |
+| Recording an acknowledgement to hide a loss | It carries the counter of what it acknowledges |
 | Malformed chunks | Every length checked before reading; tested with random input |
 | Reading the key from the host port | Keys can be written, never read back |
 
@@ -18,8 +19,8 @@
   protection in the STM32F1 is known to be weak.
 * **Hop fields are not authenticated**: an attacker can alter R, NEXT or TTL and make a chunk get lost, not change what it says.
 * **Jamming**: no radio protocol on one channel resists it.
-* **Restart of a receiver**: the replay windows live in RAM. After a restart, a chunk recorded before could be accepted once. Applications
-  that open doors should put a time or a number in their messages.
+* **Broadcasts around a restart**: nobody acknowledges them, so one sent less than 20 seconds before could be repeated once to a node that restarts in
+  between and whose floor is ahead of the origin. Messages with acknowledgement are not affected.
 * **8 byte tag**: enough for the rate of a LoRa channel, shorter than the usual 16.
 * **Public networks and versions 1 and 2** have no real protection.
 * It has had **no external audit**.

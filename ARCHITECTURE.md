@@ -54,7 +54,7 @@ Connect an antenna first: transmitting without one can destroy the radio.
 |---|---|---|
 | Longest message | 1024 bytes | 2048 bytes |
 | Neighbours and routes | 24 | 64 |
-| Program / RAM | 29 KB / 17 KB | 30 KB / 47 KB |
+| Program / RAM | 31 KB / 18 KB | 32 KB / 49 KB |
 
 All the nodes share a channel. In a band with 1 % of duty cycle, count on one message every 30 seconds or so for a network of 60
 nodes with several hops.

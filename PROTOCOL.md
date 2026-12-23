@@ -47,7 +47,7 @@ CRC is CRC-16-CCITT, polynomial `0x1021`, initial value `0xFFFF`, neither reflec
 |---|---|---|
 | 31–28 | VER | 3 |
 | 27–20 | DEST | Number of **additional** destinations: 0 for a single one |
-| 19–17 | OPT | 0 data, 1 acknowledgement, 2 hello, 3 courier |
+| 19–17 | OPT | 0 data, 1 acknowledgement, 2 hello, 3 courier, 4 freshness (section 4.1) |
 | 16 | FROM | R is present |
 | 15–10 | SEQ | Fragment number, 0 to 63 |
 | 9 | RET | The origin repeats until it is acknowledged |
@@ -112,10 +112,35 @@ The payload is encrypted with AES-128-GCM and a tag of 8 bytes.
 * Associated data: `ID | CTRL with FROM = 0 | CTRL2 & 0x00FC0400 | O | D | X`
 
 CTR must never repeat for the same O and K, not even after a restart: a node must store a limit in permanent memory **before** using
-the counters below it. Retransmissions of the same fragment keep the counter, because the content is the same.
+the counters below it, and start from that limit. Retransmissions of the same fragment keep the counter, because the content is the same.
 
 A receiver keeps for each origin the highest counter accepted and which of the 64 before it were received. It must reject what is older than
 the window. A counter already received is not delivered again, but is acknowledged again if it asks for it, once for each attempt.
+
+### 4.1 Freshness
+
+The windows are in RAM. A node that restarts, or that has to forget another one for lack of memory, could take a recorded chunk for a new one.
+This applies to messages: OPT 0 and 3.
+
+* **Counters advance together.** A node starts each message and each HELLO with a counter above the highest one that it has heard in any
+  authentic chunk, unless a message of its own is waiting for its acknowledgement. It must ignore counters from `0xF0000000` on.
+* **Limit.** Before accepting a message, its counter must be below the limit in permanent memory: if it is not, the limit is raised first.
+* **Floor.** After a restart, the floor is the stored limit. On forgetting a node from which it accepted messages, the floor rises above
+  the last counter of that node.
+* A message from an origin without a window is accepted if its counter is not below the floor. The new window must not reach below the floor.
+
+Below the floor it may be a message from a node that lags behind, so its origin is asked:
+
+1. The destination keeps the chunk without delivering or acknowledging it, and sends to the origin a chunk OPT 4 with RET = 1, no payload, and the low
+   7 bits of its CTR as ID. It asks once for each attempt received. To repeat the question it keeps CTR and increases ATT; it must take a new CTR
+   after 8 times or when the last one is older than the *recent* time below.
+2. The origin answers with OPT 4, RET = 0, the same ID and ATT, and as payload the CTR of the question (4) followed by the CTR (4 each) of its
+   messages that may still be on their way: those not acknowledged yet, and the unacknowledged kind sent recently (20 s, or 12 times the time on air of
+   66 bytes if longer).
+3. The destination must ignore an answer that does not carry the CTR of its last question. With a valid one, it opens the window at the CTR
+   of the answer, with everything before it closed except the counters listed, and processes the chunk that it kept.
+
+For hop by hop repetition, the question confirms the reception of the message, and the answer, that of the question.
 
 A network without key is *public*: SEC = 0, signature byte 0, no tag. It gives no protection at all.
 
@@ -164,7 +189,8 @@ chunks in a row without confirmation the link is considered broken.
 **Fragments.** A message longer than a chunk is split into up to 64 fragments of the same size, except the last, with the same ID, SEQ from 0 and
 MD = 1 in all but the last one. Each fragment is sent when the previous one is finished. The longest message is a limit of each implementation.
 
-**Acknowledgement.** With RET = 1 the destination answers with a chunk OPT 1, the same ID, SEQ and ATT, and one byte of payload: the OPT that it acknowledges.
+**Acknowledgement.** With RET = 1 the destination answers with a chunk OPT 1, the same ID, SEQ and ATT, and 5 bytes of payload: the OPT and the CTR that it acknowledges.
+The origin must check both, so that a recorded acknowledgement cannot confirm another message with the same ID.
 With several destinations, each one answers in its own time slot, in the order of the list. The origin goes on when the first
 destination acknowledges or, if URG = 1, when all have.
 

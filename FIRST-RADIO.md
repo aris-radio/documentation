@@ -38,7 +38,7 @@ and what to write down so that the result is useful to everybody.
 Two nodes on the table, 2 or 3 metres apart and at the lowest power: too close, a receiver saturates and it looks like a fault.
 
 ```bash
-cd firmware-stm32f1xx && make && ./FLASH.sh swd      # once with each board
+cd firmware-stm32f1xx && make && ./FLASH.sh swd      # once with each board; or load the .hex of its Releases page
 pip install ./lib-arisr-c/python
 arisr keygen
 arisr --port /dev/ttyUSB0 info                       # "unprovisioned" is right the first time; "no radio" is the wiring

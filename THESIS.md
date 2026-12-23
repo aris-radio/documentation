@@ -16,7 +16,7 @@ ARISR was born as the degree thesis of Zheng Lin Lei (2026). This page says what
 
 ## Left as future work in the thesis, done here
 
-* Authentication, protection against replay, keys derived for each use
+* Authentication, protection against replay also after a restart, keys derived for each use
 * Routing over several hops with repair, repetition at each hop
 * Courier with custody of the messages
 * Regions outside Europe and duty cycle

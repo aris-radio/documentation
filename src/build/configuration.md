@@ -31,10 +31,28 @@ If one value is not valid, **nothing** is changed: `arisr: the module refused: i
 | `--relay` | `relay` | 1 | A node passes messages on for others. 0 so that it does not |
 | `--hello-s` | `hello_s` | 60 | Seconds between HELLOs, at least 5. Equal in the whole network |
 | `--position LAT LON` | `position=(lat, lon)` | unknown | It is announced in the HELLO, encrypted if the network has a key |
+| `--radio-b`, `--region-b`, `--sf-b` | `radio_b`, `region_b`, `sf_b` | `same` | The same three, for the [second radio](#a-second-radio) |
 | `--freq-a`, `--freq-b` | `freq_a`, `freq_b` | that of the region | Another frequency, in Hz |
 | `--mac` | `mac` | from the chip | Another address. The first byte must be even |
 | `--admin` | `admin_key=…` | none | Lets you [change the key by radio](keys.md) |
 | `--legacy` | `legacy` | 0 | Also delivers messages of versions 1 and 2, marked as not authenticated |
+
+## A second radio
+
+*From version 2.4. Tested with models of the two radios, not on real ones.*
+
+If the module has two radios, the first carries network A and the second, network B. They need not be alike. This one hears orders from far away by LoRa, and talks with its neighbours by FSK:
+
+```bash
+arisr config --net-a BASE --region EU869 --sf 9 --power 20 --net-b TEAM --region-b EU868 --radio-b fsk50
+```
+
+What you do not mention is like in the first one, and `same` goes back to that. `arisr info` shows what differs.
+
+* **Each one has its own time on the air** if their regions are different. In the same region, they share it.
+* **Only one transmits at a time**, and while it does, the other one probably hears nothing: their antennas are side by side.
+* **Nothing passes from one network to the other** by itself. That is the work of a [courier](roles.md#courier), or of your program.
+* With a single radio, the module keeps these settings and does not use them: both networks go by the first one.
 
 ## The keys are not written in the command
 

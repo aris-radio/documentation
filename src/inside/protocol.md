@@ -16,7 +16,7 @@ There are two; a maker may add others, with another name.
 ### 1.1 LoRa profile
 
 LoRa modulation with explicit header, CRC on, preamble of 8 symbols and sync word `0xA5`. Every node of a network must use the same
-frequency, bandwidth and spreading factor. Default channels, with SF7 and coding rate 4/5:
+frequency, bandwidth and spreading factor. Default channels, with SF7 (SF9 in EU869) and coding rate 4/5:
 
 | Region | Frequency (MHz) | Bandwidth (kHz) | EIRP (dBm) | Duty cycle |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ frequency, bandwidth and spreading factor. Default channels, with SF7 and coding
 | AS923 | 923.2 | 125 | 13 | 1 %, 400 ms per transmission |
 | IN865 | 865.4025 | 125 | 20 | none |
 | KR920 | 922.1 | 125 | 10 | none, listen before talk |
+| EU869 | 869.525 | 125 | 27 | 10 % |
 
 This table is a starting point and not legal advice: whoever operates the device must check the rules in force.
 

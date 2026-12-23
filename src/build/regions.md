@@ -1,6 +1,6 @@
 # Regions and duty cycle
 
-The radio is shared by law. Each region says on which frequency, how loud, and for how long. The firmware brings a channel for seven of them.
+The radio is shared by law. Each region says on which frequency, how loud, and for how long. The firmware brings a channel for each of these.
 
 > [!IMPORTANT]
 > This table is a starting point and not legal advice. Rules change, and depend on the country and on the antenna. Whoever operates the device must check
@@ -17,8 +17,12 @@ The radio is shared by law. Each region says on which frequency, how loud, and f
 | `AS923` | 923.2 | 125 | 13 | 1 %, 400 ms per transmission |
 | `IN865` | 865.4025 | 125 | 20 | none |
 | `KR920` | 922.1 | 125 | 10 | none, listen before talk |
+| `EU869` | 869.525 | 125 | 27 | 10 %. From firmware 2.4. For [orders from afar](../inside/long-orders.md) |
 
 The limit is of radiated power (EIRP), and the firmware assumes an antenna without gain. If yours has, say, 5 dBi, take those 5 off with `--power`.
+
+The power is the lowest of three: that of `--power`, which is 14 if you say nothing, that of the region, and what the chip stands. An SX1276 only stands 20 dBm for 1 % of the time, so where more is allowed
+the firmware leaves it at 17. An SX1262 has no such limit.
 
 > [!WARNING]
 > In `AS923`, the 400 ms per transmission are a limit that the firmware respects by accepting only SF7, with which even a full chunk takes 384 ms, or FSK50.

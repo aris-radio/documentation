@@ -19,7 +19,7 @@ An ARIS radio chip is where this road leads. What has been checked in each step 
 
 ## Profiles
 
-A network uses one profile: a node with LoRa and another with FSK do not hear each other. Today both radios of a module use the same profile, so no courier can join them either.
+A network uses one profile: a node with LoRa and another with FSK do not hear each other. From version 2.4, a module with two radios can use a [different profile in each](../build/configuration.md#a-second-radio), and a courier can join the two networks.
 
 | | LoRa SF7, 125 kHz | FSK50 |
 |---|---|---|
@@ -62,7 +62,7 @@ The network layer asks for very little. Two things describe the radio:
 static uint32_t my_airtime(uint16_t len) { return (len + 12u) * 160u; }      /* microseconds, never 0 */
 const arisr_phy_t my_radio = { "MINE", my_airtime, 8 * 4 };                  /* minimum SNR, in quarters of a dB */
 
-cfg.phy = &my_radio;        /* NULL = LoRa */
+cfg.phy = &my_radio;        /* NULL = LoRa. If the second network has another radio: cfg.link_b */
 ```
 
 and four connect it:

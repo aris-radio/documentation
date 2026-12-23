@@ -1,7 +1,5 @@
 # Orders from afar
 
-*This is a design. The parts marked* today *work in the module, and [the rest](../status.md) is on its way.*
-
 ARIS was born from this problem: telling one thing to a whole swarm of drones at once. Here is how to do it from as far as possible. The trick is to give up everything else: **few bytes, few times, in one
 direction**.
 
@@ -17,6 +15,9 @@ direction**.
 
 It is enough that **one** drone hears the base. It repeats the order to the others, and each one repeats it once.
 
+A module with two radios does both at once, one [on each radio](../build/configuration.md#a-second-radio). The two layers are two networks, and the program of the
+drone sends again in the second what it receives in the first.
+
 ## Why 869.525 MHz and not something exotic
 
 It is the only channel of common use in Europe, among those that our chips already reach, with so much allowance. The antenna and the module are the same as always.
@@ -28,12 +29,13 @@ Calculated in empty space, with antennas without gain and 20 dB of margin for wh
 
 | | SF7 | SF9 | SF10 |
 |---|---|---|---|
-| Today: 14 dBm at 868.3 MHz | 23 km | 41 km | 55 km |
-| 20 dBm, what a common module gives, at 869.525 MHz | 46 km | 82 km | 110 km |
+| 14 dBm at 868.3 MHz | 23 km | 41 km | 55 km |
+| 17 dBm, an SX1276 at 869.525 MHz | 33 km | 58 km | 78 km |
+| 20 dBm, an SX1262 at 869.525 MHz | 46 km | 82 km | 110 km |
 
 > [!WARNING]
 > These numbers are a ceiling and not a promise. The horizon cuts them first: from an antenna at 2 m to a drone at 50 m, 35 km. From 10 m to 120 m, 58 km. With hills or buildings, much less.
-> Reaching the 500 mW also needs an amplifier that our boards do not have.
+> An SX1276 [only stands 20 dBm for 1 % of the time](../build/regions.md#the-regions). Reaching the 500 mW also needs an amplifier that our boards do not have.
 
 The other candidates: at 169 MHz the signal loses 14 dB less, but the antenna measures 44 cm and there is 1 % of the time. At 433 MHz only 10 mW are allowed. At 8 GHz
 [aircraft may not transmit](../build/frequencies.md#space).
@@ -42,20 +44,22 @@ The other candidates: at 169 MHz the signal loses 14 dB less, but the antenna me
 
 It uses what already exists, so that any ARIS device understands it:
 
-* A message to everybody, [ARIS Data](../build/data.md) of type *order*. *Today.*
-* Signed and numbered: nobody can invent one, nor repeat one recorded yesterday. *Today.*
-* Shared out by the nodes themselves, once each. *Today, on a single radio profile.*
-* Sent three times, with the same identifier, because nobody confirms it. *Missing: today they would be three orders.*
-* With an expiry time. "Return" of ten minutes ago can be dangerous. *Missing.*
-* Each drone reports its state with its usual messages, and the base sees who heard it. Everybody confirming at once would fill the channel. *Missing.*
+* A message to everybody, [ARIS Data](../build/data.md) of type *order*.
+* Signed and numbered: nobody can invent one, nor repeat one recorded yesterday.
+* Shared out by the nodes of its network, once each.
 
-**Today** the nearest thing, on one channel, is:
+The rest is the work of your program, until the module does it by itself:
+
+* Sent three times, with the same identifier, because nobody confirms it. The module delivers the three, so the program has to discard the ones it has already obeyed.
+* With an expiry time. "Return" of ten minutes ago can be dangerous.
+* Each drone reports its state with its usual messages, and the base sees who heard it. Everybody confirming at once would fill the channel.
+
+Once in each node, and then the order:
 
 ```bash
+arisr config --region EU869 --sf 9 --power 20
 arisr measure --set switch:1=1
 ```
-
-That goes out at 868.3 MHz. `--freq-a 869525000` moves the network to the other channel, but the firmware goes on applying the 14 dBm and the 1 % of `EU868`.
 
 ## Not for flying
 
@@ -65,12 +69,14 @@ That goes out at 868.3 MHz. `--freq-a 869525000` moves the network to the other 
 
 The [recommendation of the CEPT](https://docdb.cept.org/document/845) allows these devices on board aircraft under the same conditions as on the ground, and leaves aviation safety to its own authorities.
 
-## What has to be programmed
+## The road
 
-In this order, and each step is useful without the next:
+Each step is useful without the next:
 
-1. **A region `EU869`**: 869.525 MHz, 10 %, up to 27 dBm ERP. Added at the end of the list, so that no number changes its meaning.
-2. **A profile for each radio.** Today both radios of a module use the same one. With this, a drone hears orders by LoRa on one radio and talks by FSK50 on the other.
-3. **Expiry and repetition** of an order, in the specification first.
-4. **A swarm in the simulator**: how many drones receive the order, and how long it takes.
-5. **Measuring it**, first on the ground and with two nodes.
+1. The region `EU869` and a profile for each radio, from version 2.4.
+2. Passing an order from one network to the other in the module, without a program.
+3. Expiry and repetition of an order, in the specification first.
+4. A swarm in the simulator: how many drones receive the order, and how long it takes.
+5. Measurements, first on the ground and with two nodes.
+
+[State of each part](../status.md)

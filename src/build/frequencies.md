@@ -4,7 +4,7 @@
 
 ## What ARIS uses
 
-In Europe, **868.3 MHz**. With `--region`, the module moves to the band of another part of the world: the [seven regions](regions.md) go from 433 to 923 MHz. The chips are the SX1276 and the
+In Europe, **868.3 MHz**. With `--region`, the module moves to the band of another part of the world: the [other regions](regions.md) go from 433 to 923 MHz. The chips are the SX1276 and the
 SX1262, and each one does **two** modulations: LoRa, the one we use by default, and FSK, which is not LoRa. Our [FSK50](../inside/radios.md) uses the second one.
 
 So "it has a LoRa chip" does not mean "it speaks LoRa": it is a radio with two languages.
@@ -18,13 +18,13 @@ Each band is good at something. The laws of physics are the same for everybody: 
 | 169.4 to 169.475 MHz | 500 mW, 1 % of the time | 14 dB less | Very far, very little data | Idea. The SX1276 reaches this frequency, but its usual modules do not, and an antenna measures 44 cm |
 | 433.05 to 434.79 MHz | 10 mW, 10 % | 6 dB less | Through walls and plants | `--region EU433`, with a module and an antenna for that band |
 | **868.0 to 868.6 MHz** | 25 mW, 1 % | 0 | Sensors, everyday use | **By default** |
-| **869.4 to 869.65 MHz** | **500 mW, 10 %** | 0 | Orders to many, far away | Proposal: see [orders from afar](../inside/long-orders.md) |
+| **869.4 to 869.65 MHz** | **500 mW, 10 %** | 0 | Orders to many, far away | `--region EU869`, from version 2.4: see [orders from afar](../inside/long-orders.md) |
 | 2400 to 2483.5 MHz | 10 mW, no limit of time | 9 dB more | Near and fast | Idea. Needs another chip |
 
 The limits of power up to 870 MHz are of radiated power (ERP) and come from the
 [table of the CEPT](https://docdb.cept.org/document/845) for devices of any use. The antenna is for one band only: changing `--region` without changing the module and the antenna can damage the radio.
 
-A module with two radios can be in two bands at once. Today both must use the same modulation.
+A module with two radios can be in two bands at once and, from version 2.4, with a [different modulation in each](configuration.md#a-second-radio).
 
 ## Can ARIS have a frequency of its own?
 

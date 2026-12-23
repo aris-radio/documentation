@@ -67,7 +67,7 @@ arisr --port /dev/ttyUSB0 config --net-a HILL --net-b LAKE --region EU868 --role
 
 It asks for the two keys, one after the other.
 
-With one radio, both networks must use the same frequency, bandwidth and SF. With a module that has a second radio, the network `net-b` uses it, and may have its own frequency with `--freq-b`.
+With one radio, both networks must use the same frequency, bandwidth and SF. With a module that has a second radio, the network `net-b` uses it, and may have its own frequency with `--freq-b`, or [everything of its own](configuration.md#a-second-radio).
 
 ### Sending through it
 

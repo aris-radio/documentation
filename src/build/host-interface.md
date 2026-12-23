@@ -110,6 +110,7 @@ Flags: bit 0 there is a route, bit 1 it is a neighbour, bit 2 authenticated. Met
 | 14 | Lowest counter | 4 bytes, write only: [why](keys.md#the-counter-and-the-clock) |
 | 15 | Administration key | 16 bytes, or empty for none. It reads back as 0 or 1 |
 | 16 | Radio | 1 byte: 0 LoRa, 1 FSK50. INFO then says SF 0 |
+| 17, 18, 19 | Radio, region and SF of the second radio | As 16, 4 and 5. Empty: like the first one. From firmware 2.4 |
 
 They take effect after SAVE.
 

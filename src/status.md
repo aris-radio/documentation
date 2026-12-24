@@ -10,7 +10,7 @@ This is the only page that says how far along each part is. The rest of the book
 | Nano, Mini, Classic, Edu and the reference design | Revision A designed. Electrical and design rules pass, by the tools. None built | Build them, tune the radio with instruments and measure them |
 | Sale of boards | None on sale | After building and measuring them |
 | CE, FCC and other declarations | None | With the boards that are sold |
-| ARIS Alliance and *ARIS Certified* | [Proposal](inside/manufacturers.md#aris-alliance-certified-manufacturer), open to comments. Not a legal entity, and nobody can certify | Legal entity and public tests |
+| ARIS Alliance and *ARIS Certified* | [Requirements](inside/compliance.md) written, open to comments. Not a legal entity, and nobody can certify | Legal entity and public tests |
 | Radio of our own, sleep mode, update by radio | Studied: [what is open](inside/history.md#still-open) | Measurements first |
 
 Distances, and hours of battery, are calculated or simulated until there are measurements.

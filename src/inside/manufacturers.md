@@ -8,7 +8,7 @@ You can make and sell ARIS devices today. You do not have to ask, register or pa
 | Use our code | To respect its licence, GPL-2.0-or-later |
 | Make our boards, or your version of them | To respect their licence, CERN-OHL-S-2.0: publish your changes |
 | Say *"works with ARIS"* because it does | To be true |
-| Call it ARIS, use the logo, or the mark **ARIS Certified** | The certification described below |
+| Call it ARIS, use the logo, or the mark **ARIS Certified** | To meet the [requirements](compliance.md) and be verified |
 
 ## What you can change
 
@@ -30,14 +30,8 @@ free, and it says nothing about the quality of your product. Until then use `0xF
 
 > The programme is being written in the open. Say what you think in [Discussions or issues](https://github.com/aris-radio/documentation/issues), and see in [State of each part](../status.md) when it takes products.
 
-A person who buys two devices with the mark **ARIS Certified** should be able to trust that they understand each other. For that, a product
-passes this before it is sold with the mark:
-
-1. **Protocol.** A public set of tests against a reference node.
-2. **Data.** The common quantities mean what the table says.
-3. **Radio.** Power, channel and duty cycle within the profile it declares.
-4. **Security.** A way to receive reports of vulnerabilities, and a commitment to correct them.
-5. **Law.** Your own declarations (CE, FCC…). ARIS Certified does **not** replace them.
+A product with the mark **ARIS Certified** has been verified, and carries the logo of the ARIS Alliance, its model and the version of the protocol. All the requirements, with a list to tick, are in
+**[Compliance](compliance.md)**.
 
 It is meant to be cheap for the small, free for schools and for the tests you run yourself, and with every rule in public.
 

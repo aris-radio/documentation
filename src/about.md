@@ -41,7 +41,7 @@ And in all cases, respect [the rules of the radio](build/regions.md) where you a
 Anybody too, and sell it at the price they want. You can design your own device from the specification, or start from [our boards](https://github.com/aris-radio/hardware) and publish your changes to them (CERN-OHL-S-2.0).
 Nobody has to be asked.
 
-Two things are different. **The legal declarations** of what you sell, such as CE or FCC, are yours. And **the name and the logo** as a mark of a product are kept for those that pass [a test](inside/manufacturers.md#aris-alliance-certified-manufacturer).
+Two things are different. **The legal declarations** of what you sell, such as CE or FCC, are yours. And **the name and the logo** as a mark of a product are kept for those that meet [the requirements](inside/compliance.md) of the ARIS Alliance.
 [For manufacturers](inside/manufacturers.md) has the details.
 
 ## What is sold, and what never will be

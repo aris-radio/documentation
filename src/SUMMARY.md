@@ -52,6 +52,7 @@
 - [Radios: LoRa, FSK and yours](inside/radios.md)
 - [Orders from afar](inside/long-orders.md)
 - [Designing a compatible board](inside/compatible-board.md)
-- [Manufacturers and certification](inside/manufacturers.md)
+- [For manufacturers](inside/manufacturers.md)
+- [Compliance: requirements for third parties](inside/compliance.md)
 - [Contributing](inside/contributing.md)
 - [History and thesis](inside/history.md)

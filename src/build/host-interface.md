@@ -32,7 +32,7 @@ No driver, only bytes:
 ```text
 -> a5 00 01 01 ef 8c
 <- a5 00 1d 81 04 00 03 00 b2 ab fe 75 4f e8 00 07 33 c1 34 e0 00 01 e8 48 01 08 00 32 2e 31 2e 30 85 e5
-MAC b2:ab:fe:75:4f:e8 firmware 2.3.0
+MAC b2:ab:fe:75:4f:e8 firmware 2.4.0
 ```
 
 You may see another frame before the answer, for example `a5 00 02 c4 …`: a report that the module had pending.

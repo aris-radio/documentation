@@ -1,9 +1,9 @@
 # Compliance: requirements for third parties
 
-What a board or a device of another maker has to meet to be **verified by the ARIS Alliance** and carry its logo.
+What a board or a device of another maker has to meet to be **verified by the ARIS Alliance** and carry its seal.
 
-You do not need this to use ARIS, nor to manufacture and sell: [anybody can](manufacturers.md). It is needed for the logo and for the words **ARIS Certified**. The aim is that a person who buys two devices with the
-logo can trust that they understand each other.
+You do not need this to use ARIS, nor to manufacture and sell: [anybody can](manufacturers.md). It is needed for the seal and for the words **ARIS Certified**. The aim is that a person who buys two devices with the
+seal can trust that they understand each other.
 
 The verification is **for one model and one version of the protocol**, not for a brand. When it takes products is in [State of each part](../status.md).
 
@@ -15,21 +15,29 @@ Every unit **must** carry these three things, together and in this order:
 
 | | What | Example |
 |---|---|---|
-| 1 | **Logo of the ARIS Alliance** | [`mark.svg`](https://github.com/aris-radio/.github/blob/main/brand/mark.svg) |
+| 1 | **Seal of the ARIS Alliance** | [`alliance-seal.svg`](https://github.com/aris-radio/.github/blob/main/brand/alliance-seal.svg) |
 | 2 | **Model**, with its revision. The same name as in the list of verified products | `FIELD-1 rev B` |
 | 3 | **Version of the protocol** with which it was verified | `ARIS v3` |
 
-![Example of a label: the logo, the model FIELD-1 rev B, and ARIS v3](../images/compliance-label.svg)
+![On the product: the seal, the model FIELD-1 rev B, and ARIS v3. In documents: the logo with the name](../images/compliance-label.svg)
 
 * **Where.** On the board, or on the case if the board cannot be seen. In copper, silkscreen, laser or a label that does not come off by hand.
-* **If it does not fit**, because the board is less than 20 mm on its shorter side: the logo on the board, and the three together on the packaging and in the manual.
-* **The logo** is at least 5 mm wide, in one colour, whole, without stretching, turning or adding anything to it. Around it, a free space of a quarter of its width.
+* **The seal** is at least 12 mm wide, so that its letters can be read and made: at that size they are 1 mm high, with lines of 0.18 mm. In one colour, whole, without stretching or adding anything to it.
+* **If it does not fit** on the board: model and version on the board, and the three together on the packaging and in the manual.
 * **The version** is that of the protocol, not that of your firmware. It is written `ARIS v` and the number.
 * The name of the maker, and a serial number or a date of manufacture, **must** be on the product or its packaging, so that a faulty batch can be found.
-* The logo **must not** suggest that the ARIS Alliance made the product, nor that it replaces the legal marks.
+* The seal **must not** suggest that the ARIS Alliance made the product, nor that it replaces the legal marks.
+
+### Which logo goes where
+
+| Logo | Where | Who can use it |
+|---|---|---|
+| **Seal**, with the word *Certified* | Boards, products and their packaging | Only the verified model |
+| **Name**, [`alliance-name-light.svg`](https://github.com/aris-radio/.github/blob/main/brand/alliance-name-light.svg) or [`-dark`](https://github.com/aris-radio/.github/blob/main/brand/alliance-name-dark.svg) | Documents: the manual, the verification report, the letters of the Alliance | The Alliance, and the maker in the documents of a verified model |
+| **Symbol of ARIS Radio** | The boards of the project | The project |
 
 > [!IMPORTANT]
-> Our designs carry the logo. If you make them, or a version of them, and your model is not verified, **take it off**. The licence of the boards covers the design, not the logo.
+> Our designs carry the symbol of ARIS Radio, which says who makes them. If you make them, or a version of them, **take it off** and put your own mark. The licence of the boards covers the design, not the logos.
 
 ## 2. Protocol
 
@@ -68,7 +76,7 @@ Every unit **must** carry these three things, together and in this order:
 1. **Test it yourself** with this page. The [emulator](https://github.com/aris-radio/firmware-core/tree/main/emulation), `arisr monitor` and `arisr range` are free.
 2. **Send the application**: model, revision, version of the protocol, results, reports and a picture of the marking.
 3. **The ARIS Alliance repeats the tests** on real units and answers in writing, with what fails if something does.
-4. **The model enters the public list**, and can carry the logo.
+4. **The model enters the public list**, and can carry the seal.
 
 ## Afterwards
 
@@ -79,11 +87,11 @@ Every unit **must** carry these three things, together and in this order:
 | Radio, antenna, power, protocol or security | Verify it again, with another revision |
 | To a new version of the protocol | Verify it again. The units already sold keep their mark: it says which version they speak |
 
-The logo is withdrawn from a model that stops complying, or that has a serious vulnerability without correcting. The maker is told first and has time to put it right.
+The seal is withdrawn from a model that stops complying, or that has a serious vulnerability without correcting. The maker is told first and has time to put it right.
 
 ## In one glance
 
-- [ ] Logo of the ARIS Alliance, model and version of the protocol, together on the product
+- [ ] Seal of the ARIS Alliance, model and version of the protocol, together on the product
 - [ ] Protocol tested against the vectors and against a reference node
 - [ ] Radio within the limits, and measured
 - [ ] Own address, own key, counters that do not repeat

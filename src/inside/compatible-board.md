@@ -72,4 +72,4 @@ With an SX1276 in the slot, the module gains its second network: a [courier](../
 Whoever puts a radio device on the market is responsible for its conformity: CE with the radio directive in Europe, FCC in the United States, and others. A pre-certified radio module helps, and does not exempt the whole product. That the design is free does not change it, and this project
 **has no certification** to lend you.
 
-The name and the logo are another matter: see [Compliance](compliance.md). If you make one of our boards and it is not verified, take the logo off.
+The name and the logo are another matter: see [Compliance](compliance.md). If you make one of our boards, take our logo off and put your own mark.

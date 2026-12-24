@@ -30,7 +30,7 @@ free, and it says nothing about the quality of your product. Until then use `0xF
 
 > The programme is being written in the open. Say what you think in [Discussions or issues](https://github.com/aris-radio/documentation/issues), and see in [State of each part](../status.md) when it takes products.
 
-A product with the mark **ARIS Certified** has been verified, and carries the logo of the ARIS Alliance, its model and the version of the protocol. All the requirements, with a list to tick, are in
+A product with the mark **ARIS Certified** has been verified, and carries the seal of the ARIS Alliance, its model and the version of the protocol. All the requirements, with a list to tick, are in
 **[Compliance](compliance.md)**.
 
 It is meant to be cheap for the small, free for schools and for the tests you run yourself, and with every rule in public.

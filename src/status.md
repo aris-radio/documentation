@@ -13,6 +13,15 @@ This is the only page that says how far along each part is. The rest of the book
 | ARIS Alliance and *ARIS Certified* | [Requirements](inside/compliance.md) written, open to comments. Not a legal entity, and nobody can certify | Legal entity and public tests |
 | Radio of our own, sleep mode, update by radio | Studied: [what is open](inside/history.md#still-open) | Measurements first |
 
+**Known faults of version 2.4.1**, corrected in the next one:
+
+* If a neighbour is heard but does not hear us, each message to it takes about 2 seconds more, although there is another way.
+* Two long messages left half way block the reception of others for two minutes in the STM32F103.
+* A message brought by two couriers can be delivered twice if there is much traffic in between.
+* If the memory where the counter is kept is damaged, or if SAVE is used while the module transmits, the counter can go back: the others reject its messages, and a counter must never be used twice with the same key.
+* With the monitor on, a message of almost the longest size can be lost on its way to the host.
+* The drivers of C and Python can miss answers after a module restarts in the middle of one.
+
 **Known faults of version 2.4.0**, corrected in 2.4.1. Update if you have it:
 
 * **Do not use SF11 or SF12 in `EU868` or `AS923`.** A long chunk does not fit in the allowance of 1 %, never goes out, and holds back all the others without an error.

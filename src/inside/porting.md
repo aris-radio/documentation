@@ -41,6 +41,7 @@ cc -std=c11 -Wall -Wextra -c -I../firmware-core/include -I../lib-protoarisr-c/in
 | Flash `read`, `erase`, `write` | An erased page must read `0xFF`. `write` receives offsets and lengths in multiples of 4 bytes: if your flash writes bigger units, adapt it there. Return `false` if it fails: the firmware then refuses to transmit rather than repeat a counter |
 | `millis` | 32 bits, and it goes on after overflowing |
 | `link_space`, `link_write` | A ring that an interrupt empties. The firmware asks for space before writing, and never waits |
+| `link_send` | Optional. What was written is a whole frame, and can go out. Needed with SPI: there the host sets the pace, and would read filler in the middle |
 | `led` | `on` means lit. If your light is active low, invert it here |
 | `uid` | Twelve bytes, **different in each chip**. The address comes from here, and with it the [security of the encryption](security.md#the-nonce) |
 

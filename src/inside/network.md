@@ -44,9 +44,14 @@ number **plus one**: odd. It beats the old route everywhere, and is beaten by th
 
 With the same number, the lowest metric wins. There is also a *local* brake: a newer route that is worse by more than 2 does not replace one that works, unless it is much newer.
 
+### Links in one direction only
+
+A hears D, and D does not hear A: a better antenna, or noise at one of the two ends. The HELLOs of D say that the way is good, and nothing that goes by it arrives. So a neighbour that did not take over what it was given
+costs 16 more (*local*), and 32 more if it happens again. The extra goes down by one with each of its HELLOs, and disappears as soon as something gets through. If there is another way, it is used; if there is not, this one goes on being tried.
+
 ### When a route ends
 
-* It expires if nobody refreshes it in 3.5 periods.
+* It expires if nobody refreshes it in 3.5 periods. The application is told, as with any other change of route.
 * It breaks when two chunks in a row are not taken over by the next hop. This is much faster than waiting for the expiry.
 * The message that found the broken link does not wait for that. Whoever was carrying it, floods it: see [the specification](protocol.md#6-forwarding).
 * A node that restarts begins again with a low sequence. Its neighbours take it at once, and it jumps over its old number as soon as somebody announces it.

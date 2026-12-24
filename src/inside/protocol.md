@@ -50,7 +50,7 @@ A node must listen (channel activity detection) before transmitting and wait a r
 | ID | 4 | Network identifier |
 | ARIS | 4 | The letters `ARIS`, each plus the signature byte of the network (section 4), modulo 256 |
 | CTRL | 4 | Section 2.1 |
-| O | 6 | Address of the origin |
+| O | 6 | Address of the origin. Never that of a group (lowest bit of the first byte at 1): such a chunk must be rejected |
 | D | 6 | Address of the destination, `FF:FF:FF:FF:FF:FF` for everyone |
 | X | 6 × DEST | Additional destinations, at most 8 |
 | R | 6 | Address of the relay that sends this copy. Only if FROM = 1 |
@@ -198,7 +198,8 @@ random variation.
 Routing is a distance vector with destination sequences (DSDV):
 
 * The cost of a link depends on the smoothed margin of SNR over the demodulation limit: 1 from 10 dB, 2 from 6, 5 from 4, 9 from 2,
-  16 below. These values are not normative; two solid links should cost less than one at the edge.
+  16 below. These values are not normative; two solid links should cost less than one at the edge. A neighbour that is heard, but that did not
+  take over what it was given, should cost more until something gets through it: the link may work in one direction only.
 * Metric 64 or more is *unreachable*. The metric through a neighbour is what it announces plus the cost of the link.
 * A newer sequence replaces an older one. With the same sequence, the lower metric wins. A newer but clearly worse route should not replace one that works.
 * A node that detects a broken link announces the routes through it as unreachable with an odd sequence.
@@ -243,7 +244,7 @@ The origin must check both, so that a recorded acknowledgement cannot confirm an
 
 An acknowledgement of a fragment says that its sender keeps that one **and all the ones before**. A destination that does not have them, because it restarted or because it waited too long, must not
 acknowledge: the origin would believe that the message arrived. With several destinations and URG = 0 this is asked only of the first one. The time that an incomplete message is kept must take into account that,
-with a duty cycle, minutes can pass between two fragments.
+with a duty cycle, minutes can pass between two fragments. An incomplete message may give its place to a new one once its origin has had time for all its attempts.
 With several destinations, each one answers in its own time slot, in the order of the list. The origin goes on when the first
 destination acknowledges or, if URG = 1, when all have.
 

@@ -52,6 +52,8 @@ These values are calculated with the formula of the maker of the radio. Two thin
 90 % of the legal rate. With SF11 and SF12 it can spend at once one long chunk, up to 9 seconds, and recovers more slowly. If you ask for more, the message **waits in the module**. It is not refused. That is why a program that sends too much does not see errors: it sees messages
 that take longer and longer.
 
+The module does not remember what it spent before a restart: it has again that tenth to spend at once. Do not restart it every few minutes, for example to save battery.
+
 A node spends its time on three things: its HELLOs, which never take more than half; your messages; and those that it passes on for others. This is how often you can send 16 bytes without falling
 behind, counting on the other half:
 

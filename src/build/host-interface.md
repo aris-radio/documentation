@@ -41,6 +41,8 @@ You may see another frame before the answer, for example `a5 00 02 c4 …`: a re
 
 Hence the first rule of a driver: **a report may come at any time**, also between a question and its answer.
 
+And the second: **a frame may be cut in half**, if the module restarts or a cable moves. When nothing has come for 300 ms in the middle of a frame, forget it and look for `a5` in what came behind. The module does the same with yours.
+
 ## Orders
 
 | Type | Name | Payload | Answer |
@@ -55,7 +57,7 @@ Hence the first rule of a driver: **a report may come at any time**, also betwee
 | `0x13` | USE_KEY | net (1) | OK |
 | `0x20` | PEERS | | `0xA0`, 29 bytes for each node |
 | `0x21` | STATS | | `0xA1`, eleven counters of 4 bytes |
-| `0x30` | MONITOR | 1 or 0 | OK. Reports each chunk, or stops |
+| `0x30` | MONITOR | 1 or 0 | OK. Reports each chunk, or stops. If there is no room for everything, messages go first and the report of a chunk is lost |
 
 The answer to an order is its type plus `0x80`, or one of these two:
 

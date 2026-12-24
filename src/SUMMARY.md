@@ -12,6 +12,7 @@
 - [Following without hardware](start/simulator.md)
 - [Antenna first](start/antenna.md)
 - [Building your first two nodes](start/first-boards.md)
+- [With a board you can buy: RAK4631](start/rak4631.md)
 - [Installing the tool](start/install.md)
 - [Your first message](start/first-message.md)
 - [Finding neighbours](start/neighbours.md)

@@ -16,7 +16,7 @@ size and in what they have around the radio.
 | **Nano** | You design your own product | As small as reasonable. It is soldered onto another board |
 
 > [!IMPORTANT]
-> The pictures are drawn by the computer. See [which ones are available](../status.md). To begin with common parts from any shop, go to [Building your first two nodes](first-boards.md).
+> The pictures are drawn by the computer. See [which ones are available](../status.md). To begin with common parts from any shop, go to [Building your first two nodes](first-boards.md). To solder nothing, [with a RAK4631](rak4631.md).
 
 ## Three questions that decide
 

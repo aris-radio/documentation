@@ -136,7 +136,7 @@ CTR must never repeat for the same O and K, not even after a restart: a node mus
 the counters below it, and start from that limit. Retransmissions of the same fragment keep the counter, because the content is the same.
 
 A receiver keeps for each origin the highest counter accepted and which of the 64 before it were received. It must reject what is older than
-the window. A counter already received is not delivered again, but is acknowledged again if it asks for it, once for each attempt.
+the window. A counter already received is not delivered again, but is acknowledged again if it asks for it, once for each attempt, or more if its confirmation was lost (section 6).
 
 ### 4.1 Freshness
 
@@ -202,7 +202,10 @@ Routing is a distance vector with destination sequences (DSDV):
 * Metric 64 or more is *unreachable*. The metric through a neighbour is what it announces plus the cost of the link.
 * A newer sequence replaces an older one. With the same sequence, the lower metric wins. A newer but clearly worse route should not replace one that works.
 * A node that detects a broken link announces the routes through it as unreachable with an odd sequence.
-* A route not refreshed in 3.5 periods expires.
+* A route not refreshed in 3.5 periods expires. Only a **newer** sequence refreshes it: the same one heard again, from anybody, proves nothing about the destination.
+  An expired or unreachable route is taken again only with a newer sequence, during three periods more.
+* The HELLO of a node is always proof that it is there, also with an older sequence: it has restarted. The neighbour takes the route, and goes on announcing the highest sequence that it knew.
+* A node that hears its own address announced with a newer sequence than its own goes on from the next even number after that one.
 
 Triggered HELLOs may be sent after a change, at most ten in a period. In regions with a duty cycle limit, HELLOs should use at
 most half of it: a node spaces them out, and lengthens the life of the routes accordingly.
@@ -220,6 +223,16 @@ already been heard.
 acknowledgement of the destination. If it hears neither, it sends the same bytes again, up to three times in total. After two
 chunks in a row without confirmation the link is considered broken.
 
+**When the next hop does not answer.** After the third time without confirmation, if NEXT is not the destination:
+
+* A node that was forwarding the chunk, or that sent an acknowledgement or an answer of its own, must send it once more **with NHP = 0**: a flood, with the same TTL as before. The others have not forwarded that chunk, so they do now.
+* The origin of a message need not repeat it at once: its next attempt goes with NHP = 0.
+
+If NEXT is the destination, there is no other way to look for: the origin finds out by the missing acknowledgement. A relay does not acknowledge messages of users, so that its silence is not a broken link.
+
+**When the confirmation was lost.** A node that receives, with NEXT equal to its address, a chunk that it has already forwarded, and is no longer waiting for the confirmation of its own next hop, should send it
+again **with TTL = 1 and NHP = 0**. Whoever repeated it hears its confirmation, and nobody else forwards it. The destination does the same with its acknowledgement, which it sends again if it is not still sending the first one.
+
 ## 7. Messages
 
 **Fragments.** A message longer than a chunk is split into up to 64 fragments of the same size, except the last, with the same ID, SEQ from 0 and
@@ -236,7 +249,7 @@ destination acknowledges or, if URG = 1, when all have.
 
 **Retransmission.** The origin repeats with ATT increased, up to 6 attempts. The waiting time comes from the round trip measured for
 each destination (mean plus four deviations); while there is no measurement, from the time on air and number of hops. It
-doubles with each attempt, up to eight times. From the fourth attempt it must look for another path.
+doubles with each attempt, up to eight times. From the fourth attempt it must look for another path: the route to that destination, and only that one, is no longer valid.
 
 ### 7.1 Typed messages
 

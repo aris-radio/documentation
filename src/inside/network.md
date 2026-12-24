@@ -48,6 +48,8 @@ With the same number, the lowest metric wins. There is also a *local* brake: a n
 
 * It expires if nobody refreshes it in 3.5 periods.
 * It breaks when two chunks in a row are not taken over by the next hop. This is much faster than waiting for the expiry.
+* The message that found the broken link does not wait for that. Whoever was carrying it, floods it: see [the specification](protocol.md#6-forwarding).
+* A node that restarts begins again with a low sequence. Its neighbours take it at once, and it jumps over its old number as soon as somebody announces it.
 * If the table is full of live routes, new distant destinations are not stored. They are reached by flooding. Evicting others would only make everybody announce the same things over and over again.
 
 ## Forwarding
@@ -84,7 +86,7 @@ wait = mean + 4 × deviation
 It has a minimum, so that one repetition inside the path fits. If there is no measurement yet, it is estimated from the time on air and the metric. Each attempt doubles it, up to eight times. The acknowledgement brings back the number of the attempt, so that it is always known which transmission is being
 measured.
 
-**Six attempts.** From the fourth on, the route is declared broken: something is wrong with it although each hop looks well.
+**Six attempts.** From the fourth on, the route to that destination is declared broken: something is wrong with it although each hop looks well.
 
 **Several destinations.** Each one answers in its own slot, in the order of the list, so that the answers do not collide.
 

@@ -1,7 +1,6 @@
 # Orders from afar
 
-> [!IMPORTANT]
-> **This is a proposal.** The parts marked *today* exist and have been tested in an emulator. The rest is not programmed, and nothing here has been measured on the air.
+*This is a design. The parts marked* today *work in the module, and [the rest](../status.md) is on its way.*
 
 ARIS was born from this problem: telling one thing to a whole swarm of drones at once. Here is how to do it from as far as possible. The trick is to give up everything else: **few bytes, few times, in one
 direction**.

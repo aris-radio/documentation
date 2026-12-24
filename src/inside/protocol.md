@@ -227,6 +227,10 @@ MD = 1 in all but the last one. Each fragment is sent when the previous one is f
 
 **Acknowledgement.** With RET = 1 the destination answers with a chunk OPT 1, the same ID, SEQ and ATT, and 5 bytes of payload: the OPT and the CTR that it acknowledges.
 The origin must check both, so that a recorded acknowledgement cannot confirm another message with the same ID.
+
+An acknowledgement of a fragment says that its sender keeps that one **and all the ones before**. A destination that does not have them, because it restarted or because it waited too long, must not
+acknowledge: the origin would believe that the message arrived. With several destinations and URG = 0 this is asked only of the first one. The time that an incomplete message is kept must take into account that,
+with a duty cycle, minutes can pass between two fragments.
 With several destinations, each one answers in its own time slot, in the order of the list. The origin goes on when the first
 destination acknowledges or, if URG = 1, when all have.
 
@@ -261,7 +265,8 @@ A courier carries messages between two networks with no radio contact. The messa
 | 2 | Tag that identifies the message for its origin |
 | 6 | Final destination |
 
-1. A courier that belongs to the destination network and has room acknowledges, and from then on is responsible for the message.
+1. A courier that belongs to the destination network and has room acknowledges, and from then on is responsible for the message. Each fragment
+   must be acknowledged only by who has all the ones before, so that whoever acknowledges the last one has the whole message. If nobody goes on with it, the origin may start again from the first fragment, with the same ID and tag.
 2. In the destination network it sends the same content, OPT 3, to the final destination, until it is acknowledged.
 3. The destination drops repeated messages, which different couriers may bring.
 

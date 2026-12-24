@@ -76,7 +76,7 @@ They come without being asked.
 | `0xC1` | RESULT | handle (2), 1 delivered or 0 lost |
 | `0xC2` | PEER | net (1), address (6), reachable (1), metric (1): a route has changed |
 | `0xC3` | CHUNK | 1 transmitted or 0 received, radio (1), RSSI (2, signed), SNR (1, signed), the chunk |
-| `0xC4` | READY | state (1). Once, after each start |
+| `0xC4` | READY | state (1). Once, after each start, and again if a radio that was missing appears |
 | `0xC5` | KEY_RESULT | address (6), error (1). 0 is stored |
 | `0xC6` | TYPED | As MESSAGE, with the [type](data.md) (2) before the data |
 

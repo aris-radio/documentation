@@ -122,11 +122,12 @@ It costs two short chunks, once for each origin and restart. The hop by hop repe
 
 Before transmitting, three doors in this order:
 
-1. **The allowance.** A bucket with 10 % of what an hour allows, that fills at 90 % of the legal rate. With it, **no** window of an hour goes over the limit, wherever it starts.
+1. **The allowance.** A bucket with 10 % of what an hour allows, that fills during the hour with the other 90 %. If the longest chunk needs more, as with SF11 and SF12 at 1 %, the bucket is as large as that chunk and fills more slowly. With it, **no** window of an hour goes over the limit, wherever it starts.
 2. **The channel.** The radio listens for a couple of symbols (CAD). If somebody is speaking, it waits a random time.
 3. **The turn.** After each transmission, a node keeps silent for a few milliseconds, so that another may enter.
 
-If the radio does not say that it has finished, the network layer goes on by itself half a second later than expected, and the application restarts a radio that has been stuck for 15 seconds.
+If the radio does not say that it has finished, the network layer goes on by itself half a second later than expected, and the application restarts a radio that has been stuck for 15 seconds, or that for a
+minute only says that it is busy. A module that finds no radio looks for it again every 30 seconds.
 
 ## The change of key
 

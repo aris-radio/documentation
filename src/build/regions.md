@@ -49,7 +49,7 @@ These values are calculated with the formula of the maker of the radio. Two thin
 ## What 1 % means
 
 36 seconds of transmission in each hour, for each node. The firmware counts, and never goes over: a node that starts has a tenth of an hour's allowance to spend at once, and from there on it recovers at
-90 % of the legal rate. If you ask for more, the message **waits in the module**. It is not refused. That is why a program that sends too much does not see errors: it sees messages
+90 % of the legal rate. With SF11 and SF12 it can spend at once one long chunk, up to 9 seconds, and recovers more slowly. If you ask for more, the message **waits in the module**. It is not refused. That is why a program that sends too much does not see errors: it sees messages
 that take longer and longer.
 
 A node spends its time on three things: its HELLOs, which never take more than half; your messages; and those that it passes on for others. This is how often you can send 16 bytes without falling

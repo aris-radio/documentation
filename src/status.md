@@ -13,6 +13,13 @@ This is the only page that says how far along each part is. The rest of the book
 | ARIS Alliance and *ARIS Certified* | [Requirements](inside/compliance.md) written, open to comments. Not a legal entity, and nobody can certify | Legal entity and public tests |
 | Radio of our own, sleep mode, update by radio | Studied: [what is open](inside/history.md#still-open) | Measurements first |
 
+**Known faults of version 2.4.0**, corrected in the next one:
+
+* **Do not use SF11 or SF12 in `EU868` or `AS923`.** A long chunk does not fit in the allowance of 1 %, never goes out, and holds back all the others without an error.
+* A message of several fragments can be reported as delivered when it was not: if the destination restarts in the middle, with 2 KB at SF8 or slower and 1 %, or through couriers of different networks.
+* A radio that hangs is not always recovered, and a module that does not find its radio when it starts does not look for it again. Restart it.
+* A repeater can stop repeating after 25 days without traffic. Restart it.
+
 Distances, and hours of battery, are calculated or simulated until there are measurements.
 
 **Have you tried it on real boards?** [Tell us](https://github.com/aris-radio/documentation/issues), also if it went wrong. [What to write down](start/first-boards.md#what-to-write-down).

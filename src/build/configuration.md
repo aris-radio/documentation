@@ -39,7 +39,7 @@ If one value is not valid, **nothing** is changed: `arisr: the module refused: i
 
 ## A second radio
 
-*From version 2.4. Tested with models of the two radios, not on real ones.*
+*From version 2.4.*
 
 If the module has two radios, the first carries network A and the second, network B. They need not be alike. This one hears orders from far away by LoRa, and talks with its neighbours by FSK:
 

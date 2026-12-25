@@ -54,7 +54,7 @@ cc -std=c11 -Wall -Wextra -c -I../firmware-core/include -I../lib-protoarisr-c/in
 5. **Watchdog.** Let it allow for the longest erase of your flash.
 6. **Sleep** when `app_poll` returns `true`, until the next interrupt or millisecond.
 
-Two examples, each in a single file: [STM32](https://github.com/aris-radio/firmware-core/blob/main/port/stm32/port_stm32.c), with the library of the maker, and [nRF52840](https://github.com/aris-radio/firmware-core/blob/main/port/nrf52/port_nrf52840.c), without any.
+Three examples: [STM32](https://github.com/aris-radio/firmware-core/blob/main/port/stm32/port_stm32.c), with the library of the maker, [nRF52840](https://github.com/aris-radio/firmware-core/blob/main/port/nrf52/port_nrf52840.c), without any, and [ESP32-S3](https://github.com/aris-radio/firmware-core/tree/main/port/esp32s3), on an operating system.
 
 ## Limits
 

@@ -6,7 +6,7 @@ This is the only page that says how far along each part is. The rest of the book
 |---|---|---|
 | Protocol and network | Unit tests, random input, simulated networks of up to 100 nodes | Measurements on real radio |
 | Firmware for STM32F103 and STM32F411 | Published as a pre-release. The real binaries, two boards at a time, in an emulator, with models of the SX1276 and the SX1262. Two radios in one module, only with models in unit tests | Physical boards, SPI port of the host, power consumption |
-| Firmware for the RAK4631 (nRF52840 with an SX1262) | The real binary, two boards in an emulator | A physical board: loading it by USB, the radio, the crystal and the memory |
+| Firmware for the RAK4631 (nRF52840 with an SX1262) | Published as a pre-release. The real binary, two boards in an emulator | A physical board: loading it by USB, the radio, the crystal and the memory |
 | Programs for the host | Python and C against the emulated firmware, unit tests. The MQTT bridge, against a real broker with a simulated module | A physical module, the C driver on Windows, the Arduino example, a real Home Assistant |
 | Nano, Mini, Classic, Edu and the reference design | Revision A designed. Electrical and design rules pass, by the tools. None built | Build them, tune the radio with instruments and measure them |
 | Sale of boards | None on sale | After building and measuring them |

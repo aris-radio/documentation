@@ -16,7 +16,7 @@ This is the only page that says how far along each part is. The rest of the book
 | ARIS Alliance and *ARIS Certified* | [Requirements](inside/compliance.md) written, open to comments. Not a legal entity, and nobody can certify | Legal entity and public tests |
 | Radio of our own, sleep mode, update by radio | Studied: [what is open](inside/history.md#still-open) | Measurements first |
 
-**Known fault of version 2.4.2**, found by the conformance examination and corrected in the library: a chunk with extra bytes after its end is accepted, when it should be refused. The content is still protected by its tag, so nothing forged gets in.
+**Known fault of version 2.4.2**, found by the conformance examination and corrected in 2.4.3: a chunk with extra bytes after its end is accepted, when it should be refused. The content is still protected by its tag, so nothing forged gets in.
 
 **Known faults of version 2.4.1**, corrected in 2.4.2. Update if you have it:
 

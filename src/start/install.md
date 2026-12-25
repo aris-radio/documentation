@@ -111,7 +111,7 @@ freq_hz   868300000
 bw_hz     125000
 radios    0
 max_msg   1024
-version   2.4.2
+version   2.4.3
 ```
 
 `unprovisioned` means that it has no network yet. `radios 0` is also normal at this point: the node does not look for its radio until it has a

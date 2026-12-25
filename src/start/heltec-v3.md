@@ -24,7 +24,7 @@ pip install esptool
 4. Go to the folder of the download and load it. Change the port and the name of the file to yours:
 
 ```bash
-python3 -m esptool --chip esp32s3 --port /dev/ttyUSB0 write_flash 0x0 arisr-heltec-v3-v2.4.2-full.bin
+python3 -m esptool --chip esp32s3 --port /dev/ttyUSB0 write_flash 0x0 arisr-heltec-v3-v2.4.3-full.bin
 ```
 
 <div class="see">

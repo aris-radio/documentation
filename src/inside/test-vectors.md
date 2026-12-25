@@ -18,6 +18,8 @@ chunk_from_relay: correct
 
 </div>
 
+If the bytes are right, go on with [the examination of its behaviour](conformance.md).
+
 ## The data
 
 | | |

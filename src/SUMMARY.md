@@ -50,6 +50,7 @@
 - [The network algorithm](inside/network.md)
 - [Simulator and emulator](inside/simulator.md)
 - [Test vectors](inside/test-vectors.md)
+- [The conformance examination](inside/conformance.md)
 - [Porting to another microcontroller](inside/porting.md)
 - [Radios: LoRa, FSK and yours](inside/radios.md)
 - [Orders from afar](inside/long-orders.md)

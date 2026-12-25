@@ -73,7 +73,7 @@ Every unit **must** carry these three things, together and in this order:
 
 ## How a model is verified
 
-1. **Test it yourself** with this page. The [emulator](https://github.com/aris-radio/firmware-core/tree/main/emulation), `arisr monitor` and `arisr range` are free.
+1. **Test it yourself** with this page. The [conformance examination](conformance.md), the [emulator](https://github.com/aris-radio/firmware-core/tree/main/emulation), `arisr monitor` and `arisr range` are free.
 2. **Send the application**: model, revision, version of the protocol, results, reports and a picture of the marking.
 3. **The ARIS Alliance repeats the tests** on real units and answers in writing, with what fails if something does.
 4. **The model enters the public list**, and can carry the seal.

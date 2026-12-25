@@ -48,6 +48,7 @@ Have you tried it on real boards? [Tell us](https://github.com/aris-radio/docume
 | `src/` | The pages of the book |
 | `listings/` | The programs that appear in it |
 | `test-vectors/` | Encoded chunks to check another implementation |
+| `conformance/` | A program that examines how a device behaves, rule by rule |
 | `legacy/` | [Where the project comes from](legacy/README.md): the thesis of 2026 |
 
 To build the book: `mdbook serve --open`, with [mdBook](https://rust-lang.github.io/mdBook/) 0.5.4.

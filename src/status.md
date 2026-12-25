@@ -5,6 +5,7 @@ This is the only page that says how far along each part is. The rest of the book
 | Part | Checked | Next step |
 |---|---|---|
 | Protocol and network | Unit tests, random input, simulated networks of up to 100 nodes | Measurements on real radio |
+| [Conformance examination](inside/conformance.md) | Against our library, and against the firmware of an emulated Heltec V3. It finds 14 faults put on purpose in the library | An implementation of somebody else, a device through real radio, and the parts that it leaves out |
 | Firmware for STM32F103 and STM32F411 | Published as a pre-release. The real binaries, two boards at a time, in an emulator, with models of the SX1276 and the SX1262. Two radios in one module, only with models in unit tests | Physical boards, SPI port of the host, power consumption |
 | Firmware for the RAK4631 (nRF52840 with an SX1262) | Published as a pre-release. The real binary, two boards in an emulator | A physical board: loading it by USB, the radio, the crystal and the memory |
 | Firmware for the Heltec WiFi LoRa 32 V3 (ESP32-S3 with an SX1262) | Published as a pre-release. Two boards in an emulator, with the radio on a serial port: the emulator has no pins for it | A physical board: the pins and the SPI of the radio, loading it, the light and the button |
@@ -14,6 +15,8 @@ This is the only page that says how far along each part is. The rest of the book
 | CE, FCC and other declarations | None | With the boards that are sold |
 | ARIS Alliance and *ARIS Certified* | [Requirements](inside/compliance.md) written, open to comments. Not a legal entity, and nobody can certify | Legal entity and public tests |
 | Radio of our own, sleep mode, update by radio | Studied: [what is open](inside/history.md#still-open) | Measurements first |
+
+**Known fault of version 2.4.2**, found by the conformance examination and corrected in the library: a chunk with extra bytes after its end is accepted, when it should be refused. The content is still protected by its tag, so nothing forged gets in.
 
 **Known faults of version 2.4.1**, corrected in 2.4.2. Update if you have it:
 
